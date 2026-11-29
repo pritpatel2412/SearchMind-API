@@ -1,0 +1,29 @@
+{
+  "extraction_samples": [
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/path-params/",
+      "title": "Path Parameters - FastAPI",
+      "token_reduction_pct": 53.02,
+      "clean_markdown": true,
+      "code_blocks": false
+    },
+    {
+      "url": "https://redis.io/commands/incr/",
+      "title": "INCR | Redis",
+      "token_reduction_pct": 62.32,
+      "clean_markdown": true,
+      "code_blocks": false
+    }
+  ],
+  "schema_samples": [
+    {
+      "is_schema_valid": true,
+      "validation_errors": [],
+      "field_recall": 1.0,
+      "field_precision": 0.6667,
+      "missing_fields_count": 0,
+      "hallucinated_fields_count": 1,
+      "exact_matches_count": 2
+    }
+  ]
+}

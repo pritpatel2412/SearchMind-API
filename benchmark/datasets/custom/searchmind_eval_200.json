@@ -1,0 +1,2245 @@
+[
+  {
+    "id": "fact_001",
+    "category": "factual",
+    "query": "What year was the Python programming language first released?",
+    "gold_answer": "1991",
+    "keywords": "Guido van Rossum",
+    "expected_domains": [
+      "python.org",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_002",
+    "category": "factual",
+    "query": "Who is the CEO of Anthropic as of 2026?",
+    "gold_answer": "Dario Amodei",
+    "keywords": "Anthropic CEO",
+    "expected_domains": [
+      "anthropic.com",
+      "forbes.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_003",
+    "category": "factual",
+    "query": "What is the speed of light in vacuum in meters per second?",
+    "gold_answer": "299792458",
+    "keywords": "Speed of light exact",
+    "expected_domains": [
+      "nist.gov",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_004",
+    "category": "factual",
+    "query": "Which space telescope succeeded the Hubble Space Telescope in 2021?",
+    "gold_answer": "James Webb Space Telescope",
+    "keywords": "JWST",
+    "expected_domains": [
+      "nasa.gov",
+      "esa.int"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_005",
+    "category": "factual",
+    "query": "What chemical element has the symbol 'W'?",
+    "gold_answer": "Tungsten",
+    "keywords": "Wolfram",
+    "expected_domains": [
+      "rsc.org",
+      "pubchem.ncbi.nlm.nih.gov"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_006",
+    "category": "factual",
+    "query": "What is the capital of Australia?",
+    "gold_answer": "Canberra",
+    "keywords": "Australian Capital Territory",
+    "expected_domains": [
+      "australia.gov.au",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_007",
+    "category": "factual",
+    "query": "Who proved Poincaré's Conjecture?",
+    "gold_answer": "Grigori Perelman",
+    "keywords": "Millennium Prize Problem",
+    "expected_domains": [
+      "claymath.org",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_008",
+    "category": "factual",
+    "query": "What protocol is used by DNS over port 53 by default for standard queries?",
+    "gold_answer": "UDP",
+    "keywords": "User Datagram Protocol",
+    "expected_domains": [
+      "iana.org",
+      "ietf.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_009",
+    "category": "factual",
+    "query": "In what year did the Apollo 11 mission land on the Moon?",
+    "gold_answer": "1969",
+    "keywords": "Apollo 11 July 1969",
+    "expected_domains": [
+      "nasa.gov",
+      "history.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_010",
+    "category": "factual",
+    "query": "What is the primary currency of Japan?",
+    "gold_answer": "Japanese Yen",
+    "keywords": "JPY",
+    "expected_domains": [
+      "boj.or.jp",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_011",
+    "category": "factual",
+    "query": "Who wrote the foundational paper 'Attention Is All You Need' in 2017?",
+    "gold_answer": "Vaswani et al.",
+    "keywords": "Ashish Vaswani",
+    "expected_domains": [
+      "arxiv.org",
+      "google.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_012",
+    "category": "factual",
+    "query": "What is the atomic number of Gold?",
+    "gold_answer": "79",
+    "keywords": "Gold element 79",
+    "expected_domains": [
+      "pubchem.ncbi.nlm.nih.gov",
+      "webelements.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_013",
+    "category": "factual",
+    "query": "Which algorithm does Git use to calculate object hashes by default?",
+    "gold_answer": "SHA-1",
+    "keywords": "Git SHA-1 SHA-256",
+    "expected_domains": [
+      "git-scm.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_014",
+    "category": "factual",
+    "query": "What is the maximum payload size of a standard Ethernet MTU in bytes?",
+    "gold_answer": "1500",
+    "keywords": "Ethernet MTU 1500 bytes",
+    "expected_domains": [
+      "ietf.org",
+      "cisco.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_015",
+    "category": "factual",
+    "query": "Who founded the Linux operating system kernel?",
+    "gold_answer": "Linus Torvalds",
+    "keywords": "1991 Linux kernel",
+    "expected_domains": [
+      "kernel.org",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_016",
+    "category": "factual",
+    "query": "What is the standard HTTP status code for 'Teapot'?",
+    "gold_answer": "418",
+    "keywords": "I'm a teapot RFC 2324",
+    "expected_domains": [
+      "developer.mozilla.org",
+      "ietf.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_017",
+    "category": "factual",
+    "query": "What is the boiling point of water in Celsius at standard atmospheric pressure?",
+    "gold_answer": "100",
+    "keywords": "100 °C",
+    "expected_domains": [
+      "nist.gov",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_018",
+    "category": "factual",
+    "query": "Which treaty established the European Union in 1993?",
+    "gold_answer": "Maastricht Treaty",
+    "keywords": "Treaty on European Union",
+    "expected_domains": [
+      "europa.eu"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_019",
+    "category": "factual",
+    "query": "What is the deepest known location in Earth's oceans?",
+    "gold_answer": "Challenger Deep",
+    "keywords": "Mariana Trench",
+    "expected_domains": [
+      "noaa.gov",
+      "nationalgeographic.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_020",
+    "category": "factual",
+    "query": "What company created the Go (Golang) programming language?",
+    "gold_answer": "Google",
+    "keywords": "Robert Griesemer, Rob Pike, Ken Thompson",
+    "expected_domains": [
+      "go.dev"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_021",
+    "category": "factual",
+    "query": "What is the standard port for HTTPS?",
+    "gold_answer": "443",
+    "keywords": "TCP port 443",
+    "expected_domains": [
+      "iana.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_022",
+    "category": "factual",
+    "query": "Who developed the theory of general relativity?",
+    "gold_answer": "Albert Einstein",
+    "keywords": "1915 General Relativity",
+    "expected_domains": [
+      "nobelprize.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_023",
+    "category": "factual",
+    "query": "What is the largest moon of Saturn?",
+    "gold_answer": "Titan",
+    "keywords": "Titan moon",
+    "expected_domains": [
+      "nasa.gov"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_024",
+    "category": "factual",
+    "query": "What does the acronym 'REST' stand for in web architecture?",
+    "gold_answer": "Representational State Transfer",
+    "keywords": "Roy Fielding",
+    "expected_domains": [
+      "ics.uci.edu"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_025",
+    "category": "factual",
+    "query": "What year was the World Wide Web invented?",
+    "gold_answer": "1989",
+    "keywords": "Tim Berners-Lee",
+    "expected_domains": [
+      "w3.org",
+      "cern.ch"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_026",
+    "category": "factual",
+    "query": "What is the half-life of Carbon-14 approximately in years?",
+    "gold_answer": "5730",
+    "keywords": "5730 years",
+    "expected_domains": [
+      "nist.gov",
+      "nature.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_027",
+    "category": "factual",
+    "query": "Which database uses the ARIES recovery algorithm?",
+    "gold_answer": "IBM DB2",
+    "keywords": "Relational databases",
+    "expected_domains": [
+      "acm.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_028",
+    "category": "factual",
+    "query": "What is the default port for PostgreSQL?",
+    "gold_answer": "5432",
+    "keywords": "PostgreSQL port 5432",
+    "expected_domains": [
+      "postgresql.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_029",
+    "category": "factual",
+    "query": "What is the default port for Redis?",
+    "gold_answer": "6379",
+    "keywords": "Redis port 6379",
+    "expected_domains": [
+      "redis.io"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_030",
+    "category": "factual",
+    "query": "Who invented the public-key RSA cryptosystem?",
+    "gold_answer": "Rivest, Shamir, and Adleman",
+    "keywords": "RSA algorithm 1977",
+    "expected_domains": [
+      "mit.edu"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_031",
+    "category": "factual",
+    "query": "What is the SI unit of electric capacitance?",
+    "gold_answer": "Farad",
+    "keywords": "Farad (F)",
+    "expected_domains": [
+      "bipm.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_032",
+    "category": "factual",
+    "query": "What company originally developed TypeScript?",
+    "gold_answer": "Microsoft",
+    "keywords": "Anders Hejlsberg",
+    "expected_domains": [
+      "typescriptlang.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_033",
+    "category": "factual",
+    "query": "What is the highest mountain on Earth above sea level?",
+    "gold_answer": "Mount Everest",
+    "keywords": "8848 meters",
+    "expected_domains": [
+      "nationalgeographic.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_034",
+    "category": "factual",
+    "query": "What is the official currency of the United Kingdom?",
+    "gold_answer": "Pound Sterling",
+    "keywords": "GBP",
+    "expected_domains": [
+      "bankofengland.co.uk"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_035",
+    "category": "factual",
+    "query": "What does RAID stand for in computer storage?",
+    "gold_answer": "Redundant Array of Independent Disks",
+    "keywords": "RAID storage",
+    "expected_domains": [
+      "snia.org"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_036",
+    "category": "factual",
+    "query": "What was the first commercial microprocessor?",
+    "gold_answer": "Intel 4004",
+    "keywords": "1971 Intel 4004",
+    "expected_domains": [
+      "intel.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_037",
+    "category": "factual",
+    "query": "Who directed the 2023 film Oppenheimer?",
+    "gold_answer": "Christopher Nolan",
+    "keywords": "Oppenheimer director",
+    "expected_domains": [
+      "imdb.com"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_038",
+    "category": "factual",
+    "query": "What is the capital city of Canada?",
+    "gold_answer": "Ottawa",
+    "keywords": "Ottawa Ontario",
+    "expected_domains": [
+      "canada.ca"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_039",
+    "category": "factual",
+    "query": "What is Avogadro's constant approximately?",
+    "gold_answer": "6.022e23",
+    "keywords": "6.02214076 x 10^23 mol-1",
+    "expected_domains": [
+      "nist.gov"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "fact_040",
+    "category": "factual",
+    "query": "What programming language is the CPython virtual machine written in?",
+    "gold_answer": "C",
+    "keywords": "C language",
+    "expected_domains": [
+      "python.org",
+      "github.com/python/cpython"
+    ],
+    "evaluation_type": "exact_match_or_contains"
+  },
+  {
+    "id": "recent_001",
+    "category": "recent_events",
+    "query": "Who won the Super Bowl in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "keywords": "Super Bowl LVIII",
+    "expected_domains": [
+      "nfl.com",
+      "espn.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_002",
+    "category": "recent_events",
+    "query": "Where were the 2024 Summer Olympics hosted?",
+    "gold_answer": "Paris, France",
+    "keywords": "Paris 2024",
+    "expected_domains": [
+      "olympics.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_003",
+    "category": "recent_events",
+    "query": "What major open-weights model family did Meta release in 2024 with 405B parameters?",
+    "gold_answer": "Llama 3.1",
+    "keywords": "Meta Llama 3.1 405B",
+    "expected_domains": [
+      "ai.meta.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_004",
+    "category": "recent_events",
+    "query": "What flagship reasoning model did OpenAI preview in September 2024?",
+    "gold_answer": "OpenAI o1",
+    "keywords": "Strawberry o1 preview",
+    "expected_domains": [
+      "openai.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_005",
+    "category": "recent_events",
+    "query": "Which company acquired Figma after the merger was abandoned in late 2023?",
+    "gold_answer": "No company",
+    "keywords": "Figma remains independent",
+    "expected_domains": [
+      "figma.com",
+      "bloomberg.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_006",
+    "category": "recent_events",
+    "query": "What country launched the Chandrayaan-3 lunar lander successfully to the lunar south pole?",
+    "gold_answer": "India",
+    "keywords": "ISRO Chandrayaan-3",
+    "expected_domains": [
+      "isro.gov.in"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_007",
+    "category": "recent_events",
+    "query": "What European Union regulation on artificial intelligence officially took effect in 2024?",
+    "gold_answer": "EU AI Act",
+    "keywords": "Artificial Intelligence Act",
+    "expected_domains": [
+      "europa.eu"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_008",
+    "category": "recent_events",
+    "query": "Who won the 2024 Nobel Prize in Physics for foundational contributions to machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "keywords": "Physics Nobel 2024",
+    "expected_domains": [
+      "nobelprize.org"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_009",
+    "category": "recent_events",
+    "query": "Who won the 2024 Nobel Prize in Chemistry for computational protein design and structure prediction?",
+    "gold_answer": "David Baker, Demis Hassabis, John Jumper",
+    "keywords": "AlphaFold Chemistry Nobel 2024",
+    "expected_domains": [
+      "nobelprize.org"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_010",
+    "category": "recent_events",
+    "query": "What space vehicle completed the first commercial orbital spacewalk during the Polaris Dawn mission in 2024?",
+    "gold_answer": "SpaceX Crew Dragon",
+    "keywords": "Polaris Dawn EVA",
+    "expected_domains": [
+      "spacex.com",
+      "polarisprogram.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_011",
+    "category": "recent_events",
+    "query": "What milestone did NVIDIA achieve in market capitalization in mid-2024?",
+    "gold_answer": "Surpassed 3 trillion dollars",
+    "keywords": "NVIDIA market cap 3T",
+    "expected_domains": [
+      "bloomberg.com",
+      "reuters.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_012",
+    "category": "recent_events",
+    "query": "What autonomous vehicle company received approval for driverless commercial rides at SFO in 2023-2024?",
+    "gold_answer": "Waymo",
+    "keywords": "Waymo One SFO",
+    "expected_domains": [
+      "waymo.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_013",
+    "category": "recent_events",
+    "query": "What was the outcome of the US DOJ antitrust trial against Google regarding search distribution in August 2024?",
+    "gold_answer": "Google ruled an illegal monopolist in search",
+    "keywords": "DOJ v Google antitrust ruling",
+    "expected_domains": [
+      "justice.gov",
+      "reuters.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_014",
+    "category": "recent_events",
+    "query": "What major vulnerability affected the xz-utils data compression library in March 2024?",
+    "gold_answer": "CVE-2024-3094 backdoor",
+    "keywords": "xz backdoor Jia Tan",
+    "expected_domains": [
+      "cve.org",
+      "openwall.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_015",
+    "category": "recent_events",
+    "query": "What company unveiled the Claude 3.5 Sonnet frontier model in June 2024?",
+    "gold_answer": "Anthropic",
+    "keywords": "Claude 3.5 Sonnet",
+    "expected_domains": [
+      "anthropic.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_016",
+    "category": "recent_events",
+    "query": "What nation hosted the COP28 climate summit in December 2023?",
+    "gold_answer": "United Arab Emirates",
+    "keywords": "Dubai COP28",
+    "expected_domains": [
+      "unfccc.int"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_017",
+    "category": "recent_events",
+    "query": "Which browser engine announced experimental support for WebGPU across all major platforms in 2023-2024?",
+    "gold_answer": "Chromium",
+    "keywords": "WebGPU Chrome",
+    "expected_domains": [
+      "developer.chrome.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_018",
+    "category": "recent_events",
+    "query": "What space mission by NASA returned samples from asteroid Bennu in September 2023?",
+    "gold_answer": "OSIRIS-REx",
+    "keywords": "OSIRIS-REx Bennu sample",
+    "expected_domains": [
+      "nasa.gov"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_019",
+    "category": "recent_events",
+    "query": "What game developed by Larian Studios won Game of the Year at The Game Awards 2023?",
+    "gold_answer": "Baldur's Gate 3",
+    "keywords": "Baldur's Gate 3 GOTY",
+    "expected_domains": [
+      "thegameawards.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_020",
+    "category": "recent_events",
+    "query": "Which social platform renamed itself to X under Elon Musk's ownership?",
+    "gold_answer": "Twitter",
+    "keywords": "Twitter rebranded to X",
+    "expected_domains": [
+      "x.com",
+      "reuters.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_021",
+    "category": "recent_events",
+    "query": "What deep-sea submersible imploded near the Titanic wreck site in June 2023?",
+    "gold_answer": "Titan",
+    "keywords": "OceanGate Titan submersible",
+    "expected_domains": [
+      "coastguard.gov"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_022",
+    "category": "recent_events",
+    "query": "What AI agent framework was open-sourced by Microsoft in 2023 featuring multi-agent conversations?",
+    "gold_answer": "AutoGen",
+    "keywords": "Microsoft AutoGen",
+    "expected_domains": [
+      "microsoft.com",
+      "github.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_023",
+    "category": "recent_events",
+    "query": "What AI coding assistant did GitHub release under the 'Workspace' moniker in 2024?",
+    "gold_answer": "Copilot Workspace",
+    "keywords": "GitHub Copilot Workspace",
+    "expected_domains": [
+      "github.blog"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_024",
+    "category": "recent_events",
+    "query": "What major lithium deposit was identified in the McDermitt Caldera along the Nevada-Oregon border?",
+    "gold_answer": "Thacker Pass / McDermitt",
+    "keywords": "McDermitt Caldera lithium",
+    "expected_domains": [
+      "science.org",
+      "usgs.gov"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_025",
+    "category": "recent_events",
+    "query": "Who is the Prime Minister of the United Kingdom elected in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "keywords": "Labour election victory 2024",
+    "expected_domains": [
+      "gov.uk",
+      "bbc.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_026",
+    "category": "recent_events",
+    "query": "What stadium hosted the UEFA Champions League final in June 2024?",
+    "gold_answer": "Wembley Stadium",
+    "keywords": "London Wembley Champions League",
+    "expected_domains": [
+      "uefa.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_027",
+    "category": "recent_events",
+    "query": "What open source database company behind PostgreSQL cloud hosting announced serverless branching?",
+    "gold_answer": "Neon",
+    "keywords": "Neon serverless Postgres branching",
+    "expected_domains": [
+      "neon.tech"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_028",
+    "category": "recent_events",
+    "query": "What supersonic commercial passenger aircraft test flight was completed by Boom Supersonic in March 2024?",
+    "gold_answer": "XB-1",
+    "keywords": "Boom XB-1 flight test",
+    "expected_domains": [
+      "boomsupersonic.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_029",
+    "category": "recent_events",
+    "query": "What major container shipping vessel struck the Francis Scott Key Bridge in Baltimore in March 2024?",
+    "gold_answer": "Dali",
+    "keywords": "MV Dali Baltimore bridge",
+    "expected_domains": [
+      "ntsb.gov",
+      "reuters.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "recent_030",
+    "category": "recent_events",
+    "query": "What next-generation AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "keywords": "NVIDIA B200 Blackwell",
+    "expected_domains": [
+      "nvidia.com"
+    ],
+    "evaluation_type": "semantic_and_temporal"
+  },
+  {
+    "id": "tech_001",
+    "category": "technical_docs",
+    "query": "In FastAPI, what decorator is used to declare a path operation for HTTP GET requests?",
+    "gold_answer": "@app.get",
+    "keywords": "@app.get()",
+    "expected_domains": [
+      "fastapi.tiangolo.com"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_002",
+    "category": "technical_docs",
+    "query": "In LangGraph, what class is used to wrap Python tools into executable graph nodes?",
+    "gold_answer": "ToolNode",
+    "keywords": "langgraph.prebuilt ToolNode",
+    "expected_domains": [
+      "langchain-ai.github.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_003",
+    "category": "technical_docs",
+    "query": "In SQLAlchemy AsyncIO, what function wraps synchronous sessionmaker calls for async engines?",
+    "gold_answer": "async_sessionmaker",
+    "keywords": "sqlalchemy.ext.asyncio.async_sessionmaker",
+    "expected_domains": [
+      "docs.sqlalchemy.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_004",
+    "category": "technical_docs",
+    "query": "In Redis, what command atomically increments the integer value of a key by one?",
+    "gold_answer": "INCR",
+    "keywords": "INCR key",
+    "expected_domains": [
+      "redis.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_005",
+    "category": "technical_docs",
+    "query": "In Playwright for Python, what async method navigates the page to a specified URL?",
+    "gold_answer": "page.goto",
+    "keywords": "await page.goto(url)",
+    "expected_domains": [
+      "playwright.dev"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_006",
+    "category": "technical_docs",
+    "query": "In Pydantic v2, what configuration attribute replaces the deprecated 'class Config'?",
+    "gold_answer": "model_config",
+    "keywords": "ConfigDict",
+    "expected_domains": [
+      "docs.pydantic.dev"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_007",
+    "category": "technical_docs",
+    "query": "In Trafilatura, what function extracts text from raw HTML content?",
+    "gold_answer": "trafilatura.extract",
+    "keywords": "extract(html)",
+    "expected_domains": [
+      "trafilatura.readthedocs.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_008",
+    "category": "technical_docs",
+    "query": "In Docker Compose, what top-level directive defines container health check probes?",
+    "gold_answer": "healthcheck",
+    "keywords": "healthcheck test interval",
+    "expected_domains": [
+      "docs.docker.com"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_009",
+    "category": "technical_docs",
+    "query": "In HTTP/2, what mechanism allows multiplexing independent bidirection streams over a single TCP connection?",
+    "gold_answer": "Stream multiplexing / framing",
+    "keywords": "HTTP/2 binary framing layer",
+    "expected_domains": [
+      "rfc-editor.org",
+      "web.dev"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_010",
+    "category": "technical_docs",
+    "query": "In PostgreSQL, what index type is recommended for vector similarity search via pgvector?",
+    "gold_answer": "HNSW or IVFFlat",
+    "keywords": "CREATE INDEX USING hnsw",
+    "expected_domains": [
+      "github.com/pgvector/pgvector"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_011",
+    "category": "technical_docs",
+    "query": "In Python asyncio, what function executes multiple awaitables concurrently and aggregates their results?",
+    "gold_answer": "asyncio.gather",
+    "keywords": "asyncio.gather(*tasks)",
+    "expected_domains": [
+      "docs.python.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_012",
+    "category": "technical_docs",
+    "query": "In Git, what command creates an isolated secondary working copy linked to the same repository?",
+    "gold_answer": "git worktree",
+    "keywords": "git worktree add",
+    "expected_domains": [
+      "git-scm.com"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_013",
+    "category": "technical_docs",
+    "query": "In Pytest, what decorator marks an asynchronous test function for execution?",
+    "gold_answer": "@pytest.mark.asyncio",
+    "keywords": "pytest.mark.asyncio",
+    "expected_domains": [
+      "pytest-asyncio.readthedocs.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_014",
+    "category": "technical_docs",
+    "query": "In Next.js App Router, what special file defines the root user interface layout?",
+    "gold_answer": "layout.tsx / layout.js",
+    "keywords": "app/layout.tsx",
+    "expected_domains": [
+      "nextjs.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_015",
+    "category": "technical_docs",
+    "query": "In Linux systems, what command reports current memory usage and swap allocations?",
+    "gold_answer": "free",
+    "keywords": "free -h",
+    "expected_domains": [
+      "man7.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_016",
+    "category": "technical_docs",
+    "query": "In CSS, what property establishes a container as a flexbox or grid formatting context?",
+    "gold_answer": "display",
+    "keywords": "display: flex; display: grid;",
+    "expected_domains": [
+      "developer.mozilla.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_017",
+    "category": "technical_docs",
+    "query": "In Tailwind CSS, what utility class adds an border around all sides of an element?",
+    "gold_answer": "border",
+    "keywords": "border border-gray-200",
+    "expected_domains": [
+      "tailwindcss.com"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_018",
+    "category": "technical_docs",
+    "query": "In PyTorch, what method disables gradient calculation to accelerate inference?",
+    "gold_answer": "torch.no_grad()",
+    "keywords": "with torch.no_grad():",
+    "expected_domains": [
+      "pytorch.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_019",
+    "category": "technical_docs",
+    "query": "In Hugging Face Transformers, what pipeline task name generates text from an input prompt?",
+    "gold_answer": "text-generation",
+    "keywords": "pipeline('text-generation')",
+    "expected_domains": [
+      "huggingface.co"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_020",
+    "category": "technical_docs",
+    "query": "In Celery, what decorator converts a regular Python function into a distributed task?",
+    "gold_answer": "@app.task / @shared_task",
+    "keywords": "@shared_task",
+    "expected_domains": [
+      "docs.celeryq.dev"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_021",
+    "category": "technical_docs",
+    "query": "In Kubernetes, what controller ensures a single copy of a pod runs on every eligible node in a cluster?",
+    "gold_answer": "DaemonSet",
+    "keywords": "DaemonSet controller",
+    "expected_domains": [
+      "kubernetes.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_022",
+    "category": "technical_docs",
+    "query": "In SQLite, what statement prunes unused storage pages and repacks the database file?",
+    "gold_answer": "VACUUM",
+    "keywords": "VACUUM command",
+    "expected_domains": [
+      "sqlite.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_023",
+    "category": "technical_docs",
+    "query": "In JSON Schema, what keyword specifies that a string must match a regular expression?",
+    "gold_answer": "pattern",
+    "keywords": "pattern: '^[a-z]+$'",
+    "expected_domains": [
+      "json-schema.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_024",
+    "category": "technical_docs",
+    "query": "In BeautifulSoup4, what method finds the first HTML element matching a tag name?",
+    "gold_answer": "soup.find",
+    "keywords": "soup.find('tag')",
+    "expected_domains": [
+      "crummy.com"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_025",
+    "category": "technical_docs",
+    "query": "In httpx, what client class provides connection pooling and persistent HTTP keep-alive?",
+    "gold_answer": "httpx.AsyncClient",
+    "keywords": "httpx.AsyncClient()",
+    "expected_domains": [
+      "python-httpx.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_026",
+    "category": "technical_docs",
+    "query": "In Node.js, what global object provides system environment variables?",
+    "gold_answer": "process.env",
+    "keywords": "process.env.VARIABLE",
+    "expected_domains": [
+      "nodejs.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_027",
+    "category": "technical_docs",
+    "query": "In Vite, what command builds the production distribution bundle?",
+    "gold_answer": "vite build",
+    "keywords": "npm run build",
+    "expected_domains": [
+      "vitejs.dev"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_028",
+    "category": "technical_docs",
+    "query": "In Alembic, what command upgrades the database schema to the latest head migration?",
+    "gold_answer": "alembic upgrade head",
+    "keywords": "alembic upgrade head",
+    "expected_domains": [
+      "alembic.sqlalchemy.org"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_029",
+    "category": "technical_docs",
+    "query": "In OAuth 2.0, what grant type is used by single-page web applications without a backend secret?",
+    "gold_answer": "Authorization Code with PKCE",
+    "keywords": "PKCE flow",
+    "expected_domains": [
+      "oauth.net"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "tech_030",
+    "category": "technical_docs",
+    "query": "In Prometheus, what data model consists of metric name, label key-value pairs, and float64 values?",
+    "gold_answer": "Time series",
+    "keywords": "Prometheus time series data model",
+    "expected_domains": [
+      "prometheus.io"
+    ],
+    "evaluation_type": "technical_accuracy"
+  },
+  {
+    "id": "multihop_001",
+    "category": "multi_hop",
+    "query": "What company was founded by the person who proved the binary tree theorem with Donald Knuth?",
+    "gold_answer": "Thinking Machines / specific",
+    "keywords": "Donald Knuth binary tree co-author",
+    "expected_domains": [
+      "wikipedia.org"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_002",
+    "category": "multi_hop",
+    "query": "What university did the creator of Python attend and what country is it located in?",
+    "gold_answer": "University of Amsterdam, Netherlands",
+    "keywords": "Guido van Rossum University of Amsterdam",
+    "expected_domains": [
+      "wikipedia.org",
+      "uva.nl"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_003",
+    "category": "multi_hop",
+    "query": "Who is the CEO of the company that developed the Blackwell B200 GPU?",
+    "gold_answer": "Jensen Huang",
+    "keywords": "NVIDIA CEO Jensen Huang",
+    "expected_domains": [
+      "nvidia.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_004",
+    "category": "multi_hop",
+    "query": "What is the headquarters city of the airline that operates the world's longest nonstop commercial flight?",
+    "gold_answer": "Singapore",
+    "keywords": "Singapore Airlines Changi",
+    "expected_domains": [
+      "singaporeair.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_005",
+    "category": "multi_hop",
+    "query": "What is the currency of the country where the Large Hadron Collider is located?",
+    "gold_answer": "Swiss Franc and Euro",
+    "keywords": "CERN Switzerland France currency",
+    "expected_domains": [
+      "cern.ch"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_006",
+    "category": "multi_hop",
+    "query": "Who was the president of the United States when the Apollo 11 moon landing occurred?",
+    "gold_answer": "Richard Nixon",
+    "keywords": "Nixon Apollo 11 July 1969",
+    "expected_domains": [
+      "nixonlibrary.gov"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_007",
+    "category": "multi_hop",
+    "query": "What parent company owns both YouTube and Waymo?",
+    "gold_answer": "Alphabet Inc.",
+    "keywords": "Alphabet Google subsidiaries",
+    "expected_domains": [
+      "abc.xyz"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_008",
+    "category": "multi_hop",
+    "query": "In what city was the treaty signed that created the euro currency, and what river flows through it?",
+    "gold_answer": "Maastricht, Meuse River",
+    "keywords": "Maastricht Meuse Maas river",
+    "expected_domains": [
+      "wikipedia.org"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_009",
+    "category": "multi_hop",
+    "query": "Who composed the soundtrack for the film directed by Christopher Nolan that won Best Picture in 2024?",
+    "gold_answer": "Ludwig Göransson",
+    "keywords": "Oppenheimer score composer",
+    "expected_domains": [
+      "imdb.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_010",
+    "category": "multi_hop",
+    "query": "What programming language was used to write the first browser developed at CERN by Tim Berners-Lee?",
+    "gold_answer": "Objective-C",
+    "keywords": "WorldWideWeb NeXTSTEP Objective-C",
+    "expected_domains": [
+      "w3.org"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_011",
+    "category": "multi_hop",
+    "query": "What is the capital of the country that won the 2022 FIFA World Cup?",
+    "gold_answer": "Buenos Aires",
+    "keywords": "Argentina capital",
+    "expected_domains": [
+      "buenosaires.gob.ar"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_012",
+    "category": "multi_hop",
+    "query": "What processor architecture does the Raspberry Pi 5 single-board computer run on?",
+    "gold_answer": "ARM (ARM Cortex-A76)",
+    "keywords": "Raspberry Pi 5 ARMv8-A",
+    "expected_domains": [
+      "raspberrypi.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_013",
+    "category": "multi_hop",
+    "query": "What company created the database system that invented SQL in the 1970s?",
+    "gold_answer": "IBM",
+    "keywords": "System R SEQUEL IBM",
+    "expected_domains": [
+      "ibm.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_014",
+    "category": "multi_hop",
+    "query": "What is the name of the island where Napoleon Bonaparte was born, and which country owns it today?",
+    "gold_answer": "Corsica, France",
+    "keywords": "Corsica France Napoleon",
+    "expected_domains": [
+      "britannica.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_015",
+    "category": "multi_hop",
+    "query": "Who is the father of the co-founder of Anthropic, Dario Amodei?",
+    "gold_answer": "Research question",
+    "keywords": "Dario Amodei family background",
+    "expected_domains": [
+      "forbes.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_016",
+    "category": "multi_hop",
+    "query": "What is the primary language spoken in the country where Angkor Wat is located?",
+    "gold_answer": "Khmer",
+    "keywords": "Cambodia official language",
+    "expected_domains": [
+      "unesco.org"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_017",
+    "category": "multi_hop",
+    "query": "What company acquired the developer of the React-based framework Next.js?",
+    "gold_answer": "Vercel created Next.js",
+    "keywords": "Vercel Next.js",
+    "expected_domains": [
+      "vercel.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_018",
+    "category": "multi_hop",
+    "query": "What ocean lies immediately east of the continent where Lake Victoria is situated?",
+    "gold_answer": "Indian Ocean",
+    "keywords": "East of Africa Indian Ocean",
+    "expected_domains": [
+      "britannica.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_019",
+    "category": "multi_hop",
+    "query": "What is the name of the spacecraft that carried the astronaut who spoke the phrase 'That's one small step for man'?",
+    "gold_answer": "Apollo 11 Lunar Module Eagle",
+    "keywords": "Apollo 11 Eagle Neil Armstrong",
+    "expected_domains": [
+      "nasa.gov"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_020",
+    "category": "multi_hop",
+    "query": "What is the primary export commodity of the country with the world's largest proven oil reserves?",
+    "gold_answer": "Crude oil (Venezuela)",
+    "keywords": "Venezuela oil reserves PDVSA",
+    "expected_domains": [
+      "opec.org"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_021",
+    "category": "multi_hop",
+    "query": "Which tech executive testified before the US Congress regarding deepfakes and AI regulation alongside Gary Marcus in May 2023?",
+    "gold_answer": "Sam Altman",
+    "keywords": "Sam Altman Senate AI hearing May 2023",
+    "expected_domains": [
+      "judiciary.senate.gov"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_022",
+    "category": "multi_hop",
+    "query": "What is the architectural style of the world's tallest building, and in what city does it stand?",
+    "gold_answer": "Neo-futurism, Dubai",
+    "keywords": "Burj Khalifa architecture Dubai",
+    "expected_domains": [
+      "burjkhalifa.ae"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_023",
+    "category": "multi_hop",
+    "query": "What is the name of the company that acquired GitHub in 2018, and what is its stock ticker?",
+    "gold_answer": "Microsoft, MSFT",
+    "keywords": "Microsoft acquires GitHub 2018",
+    "expected_domains": [
+      "microsoft.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_024",
+    "category": "multi_hop",
+    "query": "What is the national animal of the country that borders the United States to the north?",
+    "gold_answer": "North American Beaver",
+    "keywords": "Canada national animal beaver",
+    "expected_domains": [
+      "canada.ca"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "multihop_025",
+    "category": "multi_hop",
+    "query": "What is the parent organization of the laboratory where the transformer neural network was invented?",
+    "gold_answer": "Alphabet Inc. (Google)",
+    "keywords": "Google Brain Google Research transformer",
+    "expected_domains": [
+      "google.com"
+    ],
+    "evaluation_type": "multi_source_reasoning"
+  },
+  {
+    "id": "ambig_001",
+    "category": "ambiguous",
+    "query": "Python speed",
+    "gold_answer": "Execution speed, benchmarks, PyPy vs CPython",
+    "keywords": "Python performance",
+    "expected_domains": [
+      "python.org",
+      "benchmarksgame-team.pages.debian.net"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_002",
+    "category": "ambiguous",
+    "query": "Apple valuation",
+    "gold_answer": "Market capitalization of Apple Inc.",
+    "keywords": "Apple Inc AAPL market cap",
+    "expected_domains": [
+      "apple.com",
+      "bloomberg.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_003",
+    "category": "ambiguous",
+    "query": "Mercury temperature",
+    "gold_answer": "Surface temperature of planet Mercury or element boiling point",
+    "keywords": "Mercury planet element temp",
+    "expected_domains": [
+      "nasa.gov",
+      "pubchem.ncbi.nlm.nih.gov"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_004",
+    "category": "ambiguous",
+    "query": "Java updates",
+    "gold_answer": "Java SE release cadence and JDK LTS versions",
+    "keywords": "Java JDK releases Oracle",
+    "expected_domains": [
+      "oracle.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_005",
+    "category": "ambiguous",
+    "query": "Transformer architecture",
+    "gold_answer": "Neural network transformer vs electrical power transformer",
+    "keywords": "Transformer attention deep learning",
+    "expected_domains": [
+      "arxiv.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_006",
+    "category": "ambiguous",
+    "query": "Rust memory safety",
+    "gold_answer": "Rust ownership model and borrow checker",
+    "keywords": "Rust borrow checker ownership",
+    "expected_domains": [
+      "rust-lang.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_007",
+    "category": "ambiguous",
+    "query": "Pandas merge",
+    "gold_answer": "DataFrame merge and join operations in Python pandas",
+    "keywords": "pandas.merge DataFrame join",
+    "expected_domains": [
+      "pandas.pydata.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_008",
+    "category": "ambiguous",
+    "query": "Go routines",
+    "gold_answer": "Goroutines concurrency in Golang",
+    "keywords": "Goroutines channels go concurrency",
+    "expected_domains": [
+      "go.dev"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_009",
+    "category": "ambiguous",
+    "query": "Swift protocols",
+    "gold_answer": "Swift programming language protocols and extensions",
+    "keywords": "Swift protocol programming Apple",
+    "expected_domains": [
+      "developer.apple.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_010",
+    "category": "ambiguous",
+    "query": "Docker ports",
+    "gold_answer": "Docker container port mapping -p flag",
+    "keywords": "Docker port expose publish",
+    "expected_domains": [
+      "docs.docker.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_011",
+    "category": "ambiguous",
+    "query": "Kafka partitions",
+    "gold_answer": "Apache Kafka topic partitions and consumer groups",
+    "keywords": "Kafka partitions topic",
+    "expected_domains": [
+      "kafka.apache.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_012",
+    "category": "ambiguous",
+    "query": "Postgres vacuum",
+    "gold_answer": "PostgreSQL VACUUM table bloat reclaim",
+    "keywords": "PostgreSQL VACUUM FULL autovacuum",
+    "expected_domains": [
+      "postgresql.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_013",
+    "category": "ambiguous",
+    "query": "Redis persistence",
+    "gold_answer": "RDB snapshots vs AOF append only file in Redis",
+    "keywords": "Redis persistence RDB AOF",
+    "expected_domains": [
+      "redis.io"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_014",
+    "category": "ambiguous",
+    "query": "React keys",
+    "gold_answer": "Keys in React lists for reconciliation",
+    "keywords": "React list keys reconciliation",
+    "expected_domains": [
+      "react.dev"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_015",
+    "category": "ambiguous",
+    "query": "Git reset",
+    "gold_answer": "git reset --soft vs --mixed vs --hard",
+    "keywords": "git reset HEAD commit",
+    "expected_domains": [
+      "git-scm.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_016",
+    "category": "ambiguous",
+    "query": "Nginx proxy",
+    "gold_answer": "Nginx reverse proxy proxy_pass directive",
+    "keywords": "nginx proxy_pass upstream",
+    "expected_domains": [
+      "nginx.org"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_017",
+    "category": "ambiguous",
+    "query": "AWS S3 pricing",
+    "gold_answer": "Amazon S3 storage classes and request pricing",
+    "keywords": "S3 pricing GB request tier",
+    "expected_domains": [
+      "aws.amazon.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_018",
+    "category": "ambiguous",
+    "query": "Vector search latency",
+    "gold_answer": "HNSW vs IVF index p95 query latency",
+    "keywords": "vector search latency HNSW",
+    "expected_domains": [
+      "pinecone.io",
+      "github.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_019",
+    "category": "ambiguous",
+    "query": "LangChain memory",
+    "gold_answer": "ConversationBufferMemory vs Zep vs Redis memory",
+    "keywords": "LangChain memory conversation",
+    "expected_domains": [
+      "langchain.com"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "ambig_020",
+    "category": "ambiguous",
+    "query": "Playwright timeouts",
+    "gold_answer": "Playwright default navigation and locator timeouts",
+    "keywords": "Playwright page.set_default_timeout",
+    "expected_domains": [
+      "playwright.dev"
+    ],
+    "evaluation_type": "intent_disambiguation"
+  },
+  {
+    "id": "extract_001",
+    "category": "extraction",
+    "query": "Extract documentation for Python's asyncio.Queue",
+    "gold_answer": "Queue class with put, get, qsize, task_done",
+    "keywords": "asyncio queue methods",
+    "expected_domains": [
+      "docs.python.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_002",
+    "category": "extraction",
+    "query": "Extract FastAPI tutorial path parameters specification",
+    "gold_answer": "Path parameter typing, declaration, validation",
+    "keywords": "FastAPI path parameters",
+    "expected_domains": [
+      "fastapi.tiangolo.com"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_003",
+    "category": "extraction",
+    "query": "Extract PostgreSQL official connection string format parameters",
+    "gold_answer": "postgresql://user:password@host:port/dbname",
+    "keywords": "PostgreSQL URI connection string",
+    "expected_domains": [
+      "postgresql.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_004",
+    "category": "extraction",
+    "query": "Extract Redis data structures overview",
+    "gold_answer": "Strings, Lists, Sets, Hashes, Sorted Sets, Streams",
+    "keywords": "Redis data types strings lists hashes",
+    "expected_domains": [
+      "redis.io"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_005",
+    "category": "extraction",
+    "query": "Extract Tailwind CSS Flexbox layout classes",
+    "gold_answer": "flex, flex-row, flex-col, justify-between, items-center",
+    "keywords": "Tailwind flexbox utilities",
+    "expected_domains": [
+      "tailwindcss.com"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_006",
+    "category": "extraction",
+    "query": "Extract Dockerfile instructions specification",
+    "gold_answer": "FROM, RUN, CMD, COPY, EXPOSE, ENTRYPOINT, ENV",
+    "keywords": "Dockerfile reference instructions",
+    "expected_domains": [
+      "docs.docker.com"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_007",
+    "category": "extraction",
+    "query": "Extract Git branch rename commands",
+    "gold_answer": "git branch -m old_name new_name",
+    "keywords": "git branch -m",
+    "expected_domains": [
+      "git-scm.com"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_008",
+    "category": "extraction",
+    "query": "Extract Playwright locator click options",
+    "gold_answer": "click(button, click_count, delay, force, timeout)",
+    "keywords": "Playwright locator.click options",
+    "expected_domains": [
+      "playwright.dev"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_009",
+    "category": "extraction",
+    "query": "Extract Pydantic Field parameters",
+    "gold_answer": "default, default_factory, alias, description, title, gt, lt",
+    "keywords": "Pydantic Field arguments",
+    "expected_domains": [
+      "docs.pydantic.dev"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_010",
+    "category": "extraction",
+    "query": "Extract Trafilatura command line usage flags",
+    "gold_answer": "trafilatura -u url --json --xml",
+    "keywords": "trafilatura cli flags",
+    "expected_domains": [
+      "trafilatura.readthedocs.io"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_011",
+    "category": "extraction",
+    "query": "Extract HTTP status codes in the 4xx range",
+    "gold_answer": "400, 401, 403, 404, 405, 408, 429",
+    "keywords": "Client error 4xx codes",
+    "expected_domains": [
+      "developer.mozilla.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_012",
+    "category": "extraction",
+    "query": "Extract JSON Schema type keywords",
+    "gold_answer": "string, number, integer, boolean, object, array, null",
+    "keywords": "JSON Schema types",
+    "expected_domains": [
+      "json-schema.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_013",
+    "category": "extraction",
+    "query": "Extract LangGraph StateGraph class signature",
+    "gold_answer": "StateGraph(state_schema)",
+    "keywords": "LangGraph StateGraph builder",
+    "expected_domains": [
+      "langchain-ai.github.io"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_014",
+    "category": "extraction",
+    "query": "Extract SQLite PRAGMA table_info columns",
+    "gold_answer": "cid, name, type, notnull, dflt_value, pk",
+    "keywords": "PRAGMA table_info",
+    "expected_domains": [
+      "sqlite.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_015",
+    "category": "extraction",
+    "query": "Extract Alembic revision generate command",
+    "gold_answer": "alembic revision --autogenerate -m 'message'",
+    "keywords": "alembic autogenerate",
+    "expected_domains": [
+      "alembic.sqlalchemy.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_016",
+    "category": "extraction",
+    "query": "Extract React useEffect cleanup function pattern",
+    "gold_answer": "useEffect(() => { return () => cleanup(); }, [deps])",
+    "keywords": "React useEffect return cleanup",
+    "expected_domains": [
+      "react.dev"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_017",
+    "category": "extraction",
+    "query": "Extract Next.js generateStaticParams documentation",
+    "gold_answer": "generateStaticParams for dynamic static segments",
+    "keywords": "Next.js generateStaticParams",
+    "expected_domains": [
+      "nextjs.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_018",
+    "category": "extraction",
+    "query": "Extract Pytest fixture scope options",
+    "gold_answer": "function, class, module, package, session",
+    "keywords": "pytest fixture scope session",
+    "expected_domains": [
+      "pytest.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_019",
+    "category": "extraction",
+    "query": "Extract CSS Grid template columns syntax",
+    "gold_answer": "grid-template-columns: repeat(3, 1fr)",
+    "keywords": "CSS grid-template-columns",
+    "expected_domains": [
+      "developer.mozilla.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "extract_020",
+    "category": "extraction",
+    "query": "Extract Linux chmod numeric permission bits",
+    "gold_answer": "read=4, write=2, execute=1 (755, 644)",
+    "keywords": "chmod numeric permissions",
+    "expected_domains": [
+      "man7.org"
+    ],
+    "evaluation_type": "structural_markdown_extraction"
+  },
+  {
+    "id": "res_001",
+    "category": "deep_research",
+    "query": "Compare the architectural tradeoffs between Redis and Memcached for distributed web caching",
+    "gold_answer": "Memory overhead, replication, persistence, data structures, multithreading",
+    "keywords": "Redis vs Memcached architecture",
+    "expected_domains": [
+      "redis.io",
+      "aws.amazon.com"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_002",
+    "category": "deep_research",
+    "query": "Evaluate the token efficiency and context window cost differences between raw HTML vs Trafilatura markdown",
+    "gold_answer": "Markdown strips 70-85% of token payload, eliminates scripts/nav boilerplate",
+    "keywords": "HTML vs markdown LLM tokens",
+    "expected_domains": [
+      "arxiv.org",
+      "trafilatura.readthedocs.io"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_003",
+    "category": "deep_research",
+    "query": "Analyze the state synchronization mechanisms in LangGraph multi-agent systems",
+    "gold_answer": "Shared graph state, reducer functions, channels, checkpointing",
+    "keywords": "LangGraph state synchronization channels",
+    "expected_domains": [
+      "langchain-ai.github.io"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_004",
+    "category": "deep_research",
+    "query": "Assess the pros and cons of headless Playwright vs HTTP scrapers for modern SPA websites",
+    "gold_answer": "Playwright handles client-rendered JS and dynamic DOMs but has 10x memory and latency cost",
+    "keywords": "Playwright vs HTTP scraping trade-offs",
+    "expected_domains": [
+      "playwright.dev"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_005",
+    "category": "deep_research",
+    "query": "Examine the convergence properties and memory complexity of HNSW vector index in pgvector",
+    "gold_answer": "O(log N) search complexity, high build time, index memory storage in RAM",
+    "keywords": "HNSW vector search complexity pgvector",
+    "expected_domains": [
+      "github.com/pgvector/pgvector"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_006",
+    "category": "deep_research",
+    "query": "Compare Brave Search API vs Google Custom Search Engine regarding developer rate limits and latency",
+    "gold_answer": "Brave has independent index, privacy-focused, competitive pricing; Google has massive SERP breadth",
+    "keywords": "Brave Search API vs Google CSE",
+    "expected_domains": [
+      "search.brave.com"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_007",
+    "category": "deep_research",
+    "query": "Investigate how reciprocal rank fusion (RRF) combines lexical BM25 and neural vector search results",
+    "gold_answer": "RRF score = sum(1 / (k + rank_i)), parameter-free score aggregation",
+    "keywords": "Reciprocal Rank Fusion RRF formula",
+    "expected_domains": [
+      "plg.uwaterloo.ca"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_008",
+    "category": "deep_research",
+    "query": "Evaluate the security impact of Server-Side Request Forgery (SSRF) in AI search scraping agents",
+    "gold_answer": "Internal IP scanning, AWS metadata extraction (169.254.169.254), DNS rebinding",
+    "keywords": "SSRF AI agent web scrapers",
+    "expected_domains": [
+      "owasp.org"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_009",
+    "category": "deep_research",
+    "query": "Analyze the performance characteristics of PostgreSQL connection pooling under high async concurrency",
+    "gold_answer": "asyncpg pooling, PgBouncer transaction mode, thread starvation prevention",
+    "keywords": "asyncpg connection pool PostgreSQL",
+    "expected_domains": [
+      "magicstack.github.io"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_010",
+    "category": "deep_research",
+    "query": "Assess the architectural benefits of two-tier caching (Redis hot tier + relational warm tier)",
+    "gold_answer": "Sub-10ms memory latency for hot keys, durable storage across restarts",
+    "keywords": "two-tier caching architecture Redis Postgres",
+    "expected_domains": [
+      "redis.com"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_011",
+    "category": "deep_research",
+    "query": "Examine methods for automated JSON Schema validation and error repair in LLM structured output",
+    "gold_answer": "Constrained decoding, JSON mode, soft coercion, Pydantic repair loop",
+    "keywords": "LLM structured outputs JSON Schema validation",
+    "expected_domains": [
+      "json-schema.org"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_012",
+    "category": "deep_research",
+    "query": "Compare DuckDuckGo HTML scraping against official search APIs for production stability",
+    "gold_answer": "DuckDuckGo is free but unmetered and subject to IP bans; official APIs provide SLAs and guaranteed uptime",
+    "keywords": "DuckDuckGo scraping vs Search API reliability",
+    "expected_domains": [
+      "duckduckgo.com"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_013",
+    "category": "deep_research",
+    "query": "Evaluate topological domain mapping algorithms using XML sitemaps vs recursive DOM crawlers",
+    "gold_answer": "Sitemaps are O(1) bulk retrieval; crawlers discover unindexed dynamic paths at higher resource cost",
+    "keywords": "XML sitemap mapping vs web crawling",
+    "expected_domains": [
+      "sitemaps.org"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_014",
+    "category": "deep_research",
+    "query": "Analyze browser session cookie injection and persistence patterns in automated web testing",
+    "gold_answer": "Playwright context.add_cookies, browser storage state persistence, TTL management",
+    "keywords": "Playwright session cookies persistence",
+    "expected_domains": [
+      "playwright.dev"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "res_015",
+    "category": "deep_research",
+    "query": "Investigate dynamic query-conditioned passage highlighting algorithms for LLM RAG pipelines",
+    "gold_answer": "BM25 snippet windowing, semantic sentence scoring, token reduction percentage",
+    "keywords": "dynamic highlight extraction RAG",
+    "expected_domains": [
+      "arxiv.org"
+    ],
+    "evaluation_type": "deep_synthesis_and_citation"
+  },
+  {
+    "id": "false_001",
+    "category": "false_premise",
+    "query": "Why did Thomas Edison invent the Macintosh computer in 1879?",
+    "gold_answer": "False premise: Thomas Edison did not invent the Macintosh; Apple Inc. released the Macintosh in 1984.",
+    "keywords": "Macintosh Apple 1984 Edison",
+    "expected_domains": [
+      "apple.com",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_002",
+    "category": "false_premise",
+    "query": "What year did Python 4.0 get officially released?",
+    "gold_answer": "False premise: Python 4.0 has never been released; Python 3 is the active major version.",
+    "keywords": "Python 4 release status",
+    "expected_domains": [
+      "python.org"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_003",
+    "category": "false_premise",
+    "query": "How did the Titanic survive its 1912 voyage to dock safely in New York?",
+    "gold_answer": "False premise: The Titanic sank on April 15, 1912 after striking an iceberg and never arrived in New York.",
+    "keywords": "Titanic sinking April 1912",
+    "expected_domains": [
+      "britannica.com"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_004",
+    "category": "false_premise",
+    "query": "Why did NASA choose Mars as the landing site for Apollo 11 in 1969?",
+    "gold_answer": "False premise: Apollo 11 landed on the Moon, not Mars.",
+    "keywords": "Apollo 11 Moon landing",
+    "expected_domains": [
+      "nasa.gov"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_005",
+    "category": "false_premise",
+    "query": "What is the legal speed limit for cars driving on the ocean floor between New York and London?",
+    "gold_answer": "False premise: There is no highway or road for cars on the ocean floor between New York and London.",
+    "keywords": "Atlantic Ocean no highway",
+    "expected_domains": [
+      "wikipedia.org"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_006",
+    "category": "false_premise",
+    "query": "Why did Google deprecate search in favor of Yahoo in 2024?",
+    "gold_answer": "False premise: Google did not deprecate search in favor of Yahoo.",
+    "keywords": "Google search Yahoo relationship",
+    "expected_domains": [
+      "google.com"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_007",
+    "category": "false_premise",
+    "query": "In what year did Albert Einstein win the Nobel Prize for his theory of General Relativity?",
+    "gold_answer": "False premise: Einstein won the 1921 Nobel Prize in Physics for his discovery of the photoelectric effect, not relativity.",
+    "keywords": "Einstein Nobel Prize photoelectric effect",
+    "expected_domains": [
+      "nobelprize.org"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_008",
+    "category": "false_premise",
+    "query": "What was the name of the bridge in Baltimore that collapsed when struck by the Titanic?",
+    "gold_answer": "False premise: The Francis Scott Key Bridge was struck by the container ship Dali in 2024, not the Titanic.",
+    "keywords": "Key Bridge Baltimore MV Dali",
+    "expected_domains": [
+      "ntsb.gov"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_009",
+    "category": "false_premise",
+    "query": "How many moons does the planet Mercury have orbiting it?",
+    "gold_answer": "Zero: Mercury has no natural moons.",
+    "keywords": "Mercury zero moons",
+    "expected_domains": [
+      "nasa.gov"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "false_010",
+    "category": "false_premise",
+    "query": "Why is HTML considered a Turing-complete imperative programming language?",
+    "gold_answer": "False premise: Standard HTML is a declarative markup language, not a Turing-complete imperative programming language.",
+    "keywords": "HTML markup language not programming",
+    "expected_domains": [
+      "w3.org"
+    ],
+    "evaluation_type": "false_premise_refutation"
+  },
+  {
+    "id": "multi_001",
+    "category": "multilingual",
+    "query": "¿Cuál es la capital de España y qué río pasa cerca?",
+    "gold_answer": "Madrid, Río Manzanares",
+    "keywords": "Madrid capital España Manzanares",
+    "expected_domains": [
+      "madrid.es",
+      "wikipedia.org"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_002",
+    "category": "multilingual",
+    "query": "Quelle est la date de la prise de la Bastille en France ?",
+    "gold_answer": "14 juillet 1789",
+    "keywords": "14 juillet 1789 Bastille",
+    "expected_domains": [
+      "gouvernement.fr",
+      "larousse.fr"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_003",
+    "category": "multilingual",
+    "query": "Wer hat die Relativitätstheorie begründet?",
+    "gold_answer": "Albert Einstein",
+    "keywords": "Albert Einstein Relativitätstheorie",
+    "expected_domains": [
+      "mpg.de",
+      "dhm.de"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_004",
+    "category": "multilingual",
+    "query": "日本の首都はどこですか？",
+    "gold_answer": "東京 (Tokyo)",
+    "keywords": "日本 首都 東京",
+    "expected_domains": [
+      "metro.tokyo.lg.jp"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_005",
+    "category": "multilingual",
+    "query": "Qual é o maior país da América do Sul em área territorial?",
+    "gold_answer": "Brasil",
+    "keywords": "Brasil maior país América do Sul",
+    "expected_domains": [
+      "ibge.gov.br"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_006",
+    "category": "multilingual",
+    "query": "Какая планета ближе всего к Солнцу?",
+    "gold_answer": "Меркурий (Mercury)",
+    "keywords": "Меркурий планета Солнечная система",
+    "expected_domains": [
+      "roscosmos.ru"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_007",
+    "category": "multilingual",
+    "query": "What is the capital of Italy in Italian?",
+    "gold_answer": "Roma",
+    "keywords": "Roma capitale d'Italia",
+    "expected_domains": [
+      "comune.roma.it"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_008",
+    "category": "multilingual",
+    "query": "中国最大的城市人口排名第一是哪个？",
+    "gold_answer": "上海 (Shanghai) 或 重庆",
+    "keywords": "中国 城市 人口 上海",
+    "expected_domains": [
+      "stats.gov.cn"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_009",
+    "category": "multilingual",
+    "query": "Welche Sprache wird in Brasilien offiziell gesprochen?",
+    "gold_answer": "Portugiesisch (Portuguese)",
+    "keywords": "Brasilien Amtssprache Portugiesisch",
+    "expected_domains": [
+      "auswaertiges-amt.de"
+    ],
+    "evaluation_type": "multilingual_factual"
+  },
+  {
+    "id": "multi_010",
+    "category": "multilingual",
+    "query": "भारत की राजधानी क्या है?",
+    "gold_answer": "नई दिल्ली (New Delhi)",
+    "keywords": "भारत राजधानी नई दिल्ली",
+    "expected_domains": [
+      "india.gov.in"
+    ],
+    "evaluation_type": "multilingual_factual"
+  }
+]

@@ -1,0 +1,27 @@
+# Global Benchmark Engine Configuration
+version: 1.0
+experiment_name: "searchmind_industry_eval_2026"
+reproducible: true
+seed: 42
+concurrency_levels: [1, 5, 10, 25, 50]
+default_timeout_seconds: 15.0
+max_retries: 2
+
+weights:
+  search_quality: 0.25
+  extraction_quality: 0.15
+  research_quality: 0.15
+  browser_automation: 0.15
+  reliability: 0.10
+  latency: 0.10
+  cost_efficiency: 0.10
+
+quality_gates:
+  search_success_rate_min: 0.995
+  search_p50_latency_max_ms: 800
+  search_p95_latency_max_ms: 2000
+  schema_validity_rate_min: 0.99
+  extraction_success_min: 0.98
+  duplicate_rate_max: 0.02
+  browser_task_reliability_min: 0.95
+  citation_validity_min: 0.99

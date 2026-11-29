@@ -1,0 +1,90 @@
+# Competitor Profiles & Official Pricing Catalog
+providers:
+  searchmind:
+    name: "SearchMind API"
+    category: "Hybrid Multi-Provider Web Intelligence Platform"
+    pricing:
+      cost_per_1000_searches: 1.00
+      cost_per_1000_extractions: 0.50
+      cost_per_1000_schemas: 1.50
+      cost_per_1000_actions: 2.00
+      free_tier_credits: 500
+    endpoints:
+      search: "/v1/search"
+      extract: "/v1/extract"
+      schema_extract: "/v1/extract/schema"
+      map: "/v1/map"
+      sessions: "/v1/sessions"
+      actions: "/v1/action/instruct"
+      research: "/v1/research"
+
+  tavily:
+    name: "Tavily Search API"
+    category: "Search Engine for LLMs"
+    pricing:
+      cost_per_1000_searches: 5.00
+      cost_per_1000_extractions: 4.00
+      free_tier_credits: 1000
+    base_url: "https://api.tavily.com"
+
+  tinyfish:
+    name: "TinyFish (TinySearch/TinyFetch/TinyAgent)"
+    category: "Ultra-Fast Agent Search & Automation"
+    pricing:
+      cost_per_1000_searches: 4.00
+      cost_per_1000_extractions: 3.00
+      free_tier_credits: 500
+    base_url: "https://api.tinyfish.io/v1"
+
+  exa:
+    name: "Exa (formerly Metaphor)"
+    category: "Neural Embeddings Search Engine"
+    pricing:
+      cost_per_1000_searches: 5.00
+      cost_per_1000_extractions: 3.00
+      free_tier_credits: 1000
+    base_url: "https://api.exa.ai"
+
+  firecrawl:
+    name: "Firecrawl"
+    category: "Web Scraping, Crawling & Mapping"
+    pricing:
+      cost_per_1000_searches: 0.00 # No search
+      cost_per_1000_extractions: 6.00
+      cost_per_1000_crawls: 10.00
+      free_tier_credits: 500
+    base_url: "https://api.firecrawl.dev/v1"
+
+  brave:
+    name: "Brave Search API"
+    category: "Independent Web Index"
+    pricing:
+      cost_per_1000_searches: 3.00
+      free_tier_credits: 2000
+    base_url: "https://api.search.brave.com/res/v1"
+
+  serpapi:
+    name: "SerpAPI"
+    category: "Google/Bing SERP Scraper"
+    pricing:
+      cost_per_1000_searches: 15.00
+      free_tier_credits: 100
+    base_url: "https://serpapi.com"
+
+  parallel:
+    name: "Parallel Search API"
+    category: "Parallel Agent Retrieval"
+    pricing:
+      cost_per_1000_searches: 4.50
+      free_tier_credits: 500
+    base_url: "https://api.parallel.ai/v1"
+
+  perplexity:
+    name: "Perplexity Search / Sonar API"
+    category: "Online LLM Search Engine"
+    pricing:
+      cost_per_1000_searches: 5.00
+      cost_per_1000_tokens_input: 0.001
+      cost_per_1000_tokens_output: 0.001
+      free_tier_credits: 0
+    base_url: "https://api.perplexity.ai"
