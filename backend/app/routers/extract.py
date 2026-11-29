@@ -2,6 +2,9 @@ import asyncio
 import hashlib
 import json
 import time
+import uuid
+import datetime
+from urllib.parse import urlparse
 from fastapi import APIRouter, Depends, Request, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 from typing import List, Optional
@@ -97,6 +100,10 @@ async def process_single_url(
             if emitter:
                 await emitter.emit("progress", {"stage": "vectorize", "url": url, "status": "done"})
 
+        now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        domain_val = urlparse(url).netloc
+        content_hash_val = f"sha256:{hashlib.sha256(content.encode()).hexdigest()}" if content else None
+        provider_val = "playwright" if use_js else "httpx"
         page = ExtractedPage(
             url=url,
             title=extracted.get("title", ""),
@@ -109,7 +116,13 @@ async def process_single_url(
             success=True,
             vectors=vectors,
             highlights=extracted.get("highlights"),
-            token_savings_percentage=extracted.get("token_savings_percentage")
+            token_savings_percentage=extracted.get("token_savings_percentage"),
+            domain=domain_val,
+            published_at=extracted.get("published_date"),
+            date_confidence="high" if extracted.get("published_date") else "none",
+            content_hash=content_hash_val,
+            retrieved_at=now_iso,
+            provider=provider_val
         )
         
         if emitter:
@@ -192,10 +205,37 @@ async def extract(
     db.add(log_entry)
     await db.commit()
 
+    req_id = f"req_{uuid.uuid4().hex[:16]}"
+    providers_used = ["playwright"] if request.use_js_rendering else ["httpx"]
+    latency_dict = {
+        "provider": 0,
+        "fetch": latency,
+        "rerank": 0,
+        "total": latency
+    }
+    cost_val = round(0.0005 * len(request.urls), 6)
+    meta_dict = {
+        "provider_used": providers_used,
+        "cache": "miss",
+        "latency_ms": latency_dict,
+        "cost_usd": cost_val,
+        "confidence": 1.0 if extracted_count > 0 else 0.0,
+        "conflict": False,
+        "escalations": 0,
+        "unsupported_claims": 0,
+        "warnings": []
+    }
+
     return ExtractResponse(
         results=results,
         extracted_count=extracted_count,
-        failed_count=failed_count
+        failed_count=failed_count,
+        request_id=req_id,
+        provider_used=providers_used,
+        cache="miss",
+        latency_ms=latency_dict,
+        cost_usd=cost_val,
+        meta=meta_dict
     )
 
 @router.post("/extract/stream", tags=["Extract"])

@@ -22,6 +22,13 @@ class SearchResult(BaseModel):
     author: Optional[str] = None
     highlights: Optional[List[PassageHighlight]] = None
     token_savings_percentage: Optional[float] = None
+    domain: Optional[str] = None
+    published_at: Optional[str] = None
+    date_confidence: Optional[str] = None
+    content_hash: Optional[str] = None
+    retrieved_at: Optional[str] = None
+    provider: Optional[str] = None
+    passages: Optional[List[dict]] = None
 
 
 class Citation(BaseModel):
@@ -40,6 +47,12 @@ class SearchResponse(BaseModel):
     cached: bool = False
     search_depth: str = "basic"
     response_time_ms: Optional[int] = None
+    request_id: Optional[str] = None
+    provider_used: List[str] = []
+    cache: str = "miss"
+    latency_ms: Optional[dict] = None
+    cost_usd: float = 0.0
+    meta: Optional[dict] = None
 
 
 # --- Extract Models ---
@@ -57,12 +70,24 @@ class ExtractedPage(BaseModel):
     error: Optional[str] = None
     highlights: Optional[List[PassageHighlight]] = None
     token_savings_percentage: Optional[float] = None
+    domain: Optional[str] = None
+    published_at: Optional[str] = None
+    date_confidence: Optional[str] = None
+    content_hash: Optional[str] = None
+    retrieved_at: Optional[str] = None
+    provider: Optional[str] = "native"
 
 
 class ExtractResponse(BaseModel):
     results: List[ExtractedPage]
     extracted_count: int
     failed_count: int
+    request_id: Optional[str] = None
+    provider_used: List[str] = []
+    cache: str = "miss"
+    latency_ms: Optional[dict] = None
+    cost_usd: float = 0.0
+    meta: Optional[dict] = None
 
 
 class SchemaExtractResponse(BaseModel):
@@ -73,6 +98,12 @@ class SchemaExtractResponse(BaseModel):
     execution_time_ms: int
     tokens_used: int = 0
     cached: bool = False
+    request_id: Optional[str] = None
+    provider_used: List[str] = []
+    cache: str = "miss"
+    latency_ms: Optional[dict] = None
+    cost_usd: float = 0.0
+    meta: Optional[dict] = None
 
 
 # --- Research Models ---

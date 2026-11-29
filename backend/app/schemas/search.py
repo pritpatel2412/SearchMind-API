@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field
-from typing import Optional, List
+from typing import Optional, List, Dict, Any
 from enum import Enum
 
 class SearchDepth(str, Enum):
@@ -49,6 +49,15 @@ class SearchResult(BaseModel):
     vectors: Optional[List[dict]] = None
     highlights: Optional[List[PassageHighlight]] = None
     token_savings_percentage: Optional[float] = None
+    
+    # Contract v1.1 attributes
+    domain: Optional[str] = None
+    published_at: Optional[str] = None
+    date_confidence: Optional[str] = None
+    content_hash: Optional[str] = None
+    retrieved_at: Optional[str] = None
+    provider: Optional[str] = None
+    passages: Optional[List[Dict[str, Any]]] = None
 
 class Citation(BaseModel):
     index: int
@@ -65,3 +74,11 @@ class SearchResponse(BaseModel):
     cached: bool = False
     search_depth: str = "basic"
     response_time_ms: Optional[int] = None
+    
+    # Contract v1.1 metadata
+    request_id: Optional[str] = None
+    provider_used: List[str] = Field(default_factory=list)
+    cache: str = "miss"
+    latency_ms: Optional[Dict[str, int]] = None
+    cost_usd: float = 0.0
+    meta: Optional[Dict[str, Any]] = None

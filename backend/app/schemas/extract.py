@@ -27,11 +27,27 @@ class ExtractedPage(BaseModel):
     vectors: Optional[List[dict]] = None
     highlights: Optional[List[PassageHighlight]] = None
     token_savings_percentage: Optional[float] = None
+    
+    # Contract v1.1
+    domain: Optional[str] = None
+    published_at: Optional[str] = None
+    date_confidence: Optional[str] = None
+    content_hash: Optional[str] = None
+    retrieved_at: Optional[str] = None
+    provider: Optional[str] = "native"
 
 class ExtractResponse(BaseModel):
     results: List[ExtractedPage]
     extracted_count: int
     failed_count: int
+    
+    # Contract v1.1 metadata
+    request_id: Optional[str] = None
+    provider_used: List[str] = Field(default_factory=list)
+    cache: str = "miss"
+    latency_ms: Optional[Dict[str, int]] = None
+    cost_usd: float = 0.0
+    meta: Optional[Dict[str, Any]] = None
 
 class SchemaExtractRequest(BaseModel):
     url: Optional[str] = Field(default=None, description="URL of target web page to scrape and extract from")
@@ -50,3 +66,11 @@ class SchemaExtractResponse(BaseModel):
     execution_time_ms: int
     tokens_used: int = 0
     cached: bool = False
+    
+    # Contract v1.1 metadata
+    request_id: Optional[str] = None
+    provider_used: List[str] = Field(default_factory=list)
+    cache: str = "miss"
+    latency_ms: Optional[Dict[str, int]] = None
+    cost_usd: float = 0.0
+    meta: Optional[Dict[str, Any]] = None

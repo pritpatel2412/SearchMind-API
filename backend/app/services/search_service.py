@@ -2,6 +2,10 @@ import asyncio
 import hashlib
 import json
 import logging
+import time
+import uuid
+import datetime
+from urllib.parse import urlparse
 from typing import Optional
 
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -40,20 +44,41 @@ async def perform_search(req: SearchRequest, db: Optional[AsyncSession] = None) 
     }
     cache_key = "search:" + hashlib.sha256(json.dumps(cache_payload, sort_keys=True).encode()).hexdigest()
 
+    t_pipeline_start = time.perf_counter()
+    fetch_ms = 0
+    rerank_ms = 0
+
     try:
         cached = await get_cached(cache_key, db=db)
         if cached:
             cached["cached"] = True
+            cached["cache"] = "hit"
+            if not cached.get("request_id"):
+                cached["request_id"] = f"req_{uuid.uuid4().hex[:16]}"
+            if not cached.get("meta"):
+                cached["meta"] = {
+                    "provider_used": cached.get("provider_used", []),
+                    "cache": "hit",
+                    "latency_ms": {"provider": 0, "fetch": 0, "rerank": 0, "total": int((time.perf_counter() - t_pipeline_start) * 1000)},
+                    "cost_usd": 0.0,
+                    "confidence": 0.95,
+                    "conflict": False,
+                    "escalations": 0,
+                    "unsupported_claims": 0,
+                    "warnings": []
+                }
             return SearchResponse(**cached)
     except Exception as e:
         logger.error(f"Error checking cache: {e}")
 
     # 2. Get search results (Brave → SerpAPI → DuckDuckGo)
+    t_prov_start = time.perf_counter()
     raw_results = await web_search(
         query=req.query,
         num_results=req.num_results + 5,  # Fetch extra to allow filtering
         freshness=req.time_range,
     )
+    provider_ms = int((time.perf_counter() - t_prov_start) * 1000)
 
     # 3. Filter by include/exclude domains
     if req.include_domains:
@@ -66,14 +91,18 @@ async def perform_search(req: SearchRequest, db: Optional[AsyncSession] = None) 
 
     # 5. Fetch + extract content (if advanced/deep search)
     if req.search_depth == "advanced":
+        t_fetch_start = time.perf_counter()
         tasks = [enrich_result(r, extract_images=req.extract_images) for r in raw_results[:req.num_results]]
         raw_results = await asyncio.gather(*tasks)
+        fetch_ms = int((time.perf_counter() - t_fetch_start) * 1000)
     else:
         for r in raw_results:
             r["content"] = r.get("snippet", "")
 
     # 6. Rank results
+    t_rank_start = time.perf_counter()
     ranked = rank_results(raw_results, req.query)[:req.num_results]
+    rerank_ms = int((time.perf_counter() - t_rank_start) * 1000)
 
     # 7. AI answer synthesis (if requested and we have results)
     answer = None
@@ -113,6 +142,12 @@ async def perform_search(req: SearchRequest, db: Optional[AsyncSession] = None) 
             r["token_savings_percentage"] = savings
 
     # 9. Assemble response model
+    req_id = f"req_{uuid.uuid4().hex[:16]}"
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    providers_used = list(dict.fromkeys(r.get("provider", "duckduckgo") for r in ranked if r.get("provider")))
+    if not providers_used:
+        providers_used = ["duckduckgo"]
+
     search_results = [
         SearchResult(
             title=r.get("title", ""),
@@ -125,10 +160,37 @@ async def perform_search(req: SearchRequest, db: Optional[AsyncSession] = None) 
             extraction_status=r.get("extraction_status", "ok"),
             vectors=r.get("vectors"),
             highlights=r.get("highlights"),
-            token_savings_percentage=r.get("token_savings_percentage")
+            token_savings_percentage=r.get("token_savings_percentage"),
+            domain=urlparse(r.get("url", "")).netloc,
+            published_at=r.get("published_date"),
+            date_confidence="high" if r.get("published_date") else "none",
+            content_hash=f"sha256:{hashlib.sha256(r.get('content', '').encode()).hexdigest()}" if r.get("content") else None,
+            retrieved_at=now_iso,
+            provider=r.get("provider", providers_used[0])
         )
         for r in ranked
     ]
+
+    total_ms = int((time.perf_counter() - t_pipeline_start) * 1000)
+    latency_dict = {
+        "provider": provider_ms,
+        "fetch": fetch_ms,
+        "rerank": rerank_ms,
+        "total": total_ms
+    }
+    cost_val = 0.005 if "brave" in providers_used else (0.008 if "serpapi" in providers_used else 0.0)
+
+    meta_dict = {
+        "provider_used": providers_used,
+        "cache": "miss",
+        "latency_ms": latency_dict,
+        "cost_usd": cost_val,
+        "confidence": 0.95 if ranked else 0.0,
+        "conflict": False,
+        "escalations": 0,
+        "unsupported_claims": 0,
+        "warnings": []
+    }
 
     response = SearchResponse(
         query=req.query,
@@ -137,7 +199,14 @@ async def perform_search(req: SearchRequest, db: Optional[AsyncSession] = None) 
         citations=citations,
         cached=False,
         result_count=len(search_results),
-        search_depth=req.search_depth.value
+        search_depth=req.search_depth.value,
+        response_time_ms=total_ms,
+        request_id=req_id,
+        provider_used=providers_used,
+        cache="miss",
+        latency_ms=latency_dict,
+        cost_usd=cost_val,
+        meta=meta_dict
     )
 
     # 10. Cache the response
@@ -164,14 +233,33 @@ async def perform_search_streaming(req: SearchRequest, emitter: ProgressEmitter,
     }
     cache_key = "search:" + hashlib.sha256(json.dumps(cache_payload, sort_keys=True).encode()).hexdigest()
 
+    t_stream_start = time.perf_counter()
+
     cached = await get_cached(cache_key, db=db)
     if cached:
         cached["cached"] = True
+        cached["cache"] = "hit"
+        if not cached.get("request_id"):
+            cached["request_id"] = f"req_{uuid.uuid4().hex[:16]}"
+        if not cached.get("meta"):
+            cached["meta"] = {
+                "provider_used": cached.get("provider_used", []),
+                "cache": "hit",
+                "latency_ms": {"provider": 0, "fetch": 0, "rerank": 0, "total": int((time.perf_counter() - t_stream_start) * 1000)},
+                "cost_usd": 0.0,
+                "confidence": 0.95,
+                "conflict": False,
+                "escalations": 0,
+                "unsupported_claims": 0,
+                "warnings": []
+            }
         await emitter.emit("progress", {"stage": "cache", "status": "hit"})
         return SearchResponse(**cached)
 
     await emitter.emit("progress", {"stage": "provider_query", "provider": "brave", "status": "start"})
+    t_prov = time.perf_counter()
     raw_results = await web_search(query=req.query, num_results=req.num_results + 5, freshness=req.time_range)
+    prov_ms = int((time.perf_counter() - t_prov) * 1000)
     await emitter.emit("progress", {"stage": "provider_query", "provider": "brave", "status": "done", "results_found": len(raw_results)})
 
     if req.include_domains:
@@ -181,15 +269,20 @@ async def perform_search_streaming(req: SearchRequest, emitter: ProgressEmitter,
 
     raw_results = filter_safe_results(raw_results)
 
+    fetch_ms = 0
     if req.search_depth == "advanced":
+        t_f = time.perf_counter()
         tasks = [enrich_result(r, emitter, i, extract_images=req.extract_images) for i, r in enumerate(raw_results[:req.num_results])]
         raw_results = await asyncio.gather(*tasks)
+        fetch_ms = int((time.perf_counter() - t_f) * 1000)
     else:
         for r in raw_results:
             r["content"] = r.get("snippet", "")
 
     await emitter.emit("progress", {"stage": "rank", "status": "start"})
+    t_rk = time.perf_counter()
     ranked = rank_results(raw_results, req.query)[:req.num_results]
+    rk_ms = int((time.perf_counter() - t_rk) * 1000)
     await emitter.emit("progress", {"stage": "rank", "status": "done", "ranked_count": len(ranked)})
 
     answer = None
@@ -226,22 +319,71 @@ async def perform_search_streaming(req: SearchRequest, emitter: ProgressEmitter,
             r["highlights"] = h_list
             r["token_savings_percentage"] = savings
 
+    req_id = f"req_{uuid.uuid4().hex[:16]}"
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    providers_used = list(dict.fromkeys(r.get("provider", "duckduckgo") for r in ranked if r.get("provider")))
+    if not providers_used:
+        providers_used = ["duckduckgo"]
+
     search_results = [
         SearchResult(
-            title=r.get("title", ""), url=r.get("url", ""), content=r.get("content", ""),
-            score=r.get("score", 0.5), published_date=r.get("published_date"),
-            source_type=r.get("source_type", "webpage"), author=r.get("author"),
+            title=r.get("title", ""),
+            url=r.get("url", ""),
+            content=r.get("content", ""),
+            score=r.get("score", 0.5),
+            published_date=r.get("published_date"),
+            source_type=r.get("source_type", "webpage"),
+            author=r.get("author"),
             extraction_status=r.get("extraction_status", "ok"),
             vectors=r.get("vectors"),
             highlights=r.get("highlights"),
-            token_savings_percentage=r.get("token_savings_percentage")
+            token_savings_percentage=r.get("token_savings_percentage"),
+            domain=urlparse(r.get("url", "")).netloc,
+            published_at=r.get("published_date"),
+            date_confidence="high" if r.get("published_date") else "none",
+            content_hash=f"sha256:{hashlib.sha256(r.get('content', '').encode()).hexdigest()}" if r.get("content") else None,
+            retrieved_at=now_iso,
+            provider=r.get("provider", providers_used[0])
         )
         for r in ranked
     ]
 
+    total_ms = int((time.perf_counter() - t_stream_start) * 1000)
+    latency_dict = {
+        "provider": prov_ms,
+        "fetch": fetch_ms,
+        "rerank": rk_ms,
+        "total": total_ms
+    }
+    cost_val = 0.005 if "brave" in providers_used else (0.008 if "serpapi" in providers_used else 0.0)
+
+    meta_dict = {
+        "provider_used": providers_used,
+        "cache": "miss",
+        "latency_ms": latency_dict,
+        "cost_usd": cost_val,
+        "confidence": 0.95 if ranked else 0.0,
+        "conflict": False,
+        "escalations": 0,
+        "unsupported_claims": 0,
+        "warnings": []
+    }
+
     response = SearchResponse(
-        query=req.query, answer=answer, results=search_results, citations=citations,
-        cached=False, result_count=len(search_results), search_depth=req.search_depth.value
+        query=req.query,
+        answer=answer,
+        results=search_results,
+        citations=citations,
+        cached=False,
+        result_count=len(search_results),
+        search_depth=req.search_depth.value,
+        response_time_ms=total_ms,
+        request_id=req_id,
+        provider_used=providers_used,
+        cache="miss",
+        latency_ms=latency_dict,
+        cost_usd=cost_val,
+        meta=meta_dict
     )
     
     try:

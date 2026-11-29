@@ -2,6 +2,7 @@ import time
 import json
 import hashlib
 import logging
+import uuid
 from typing import Dict, Any, Optional, List, Tuple
 try:
     import jsonschema
@@ -163,6 +164,26 @@ Instructions:
         extracted_data = _attempt_soft_coercion(extracted_data, req.schema_definition)
 
     execution_time = int((time.time() - start_time) * 1000)
+    req_id = f"req_{uuid.uuid4().hex[:16]}"
+    providers_used = ["groq_json_schema"] if settings.LLM_API_KEY else ["heuristic"]
+    latency_dict = {
+        "provider": execution_time,
+        "fetch": 0,
+        "rerank": 0,
+        "total": execution_time
+    }
+    cost_val = round((tokens_used / 1000.0) * 0.0001, 6) if tokens_used else 0.0
+    meta_dict = {
+        "provider_used": providers_used,
+        "cache": "miss",
+        "latency_ms": latency_dict,
+        "cost_usd": cost_val,
+        "confidence": 1.0 if validation_status == "valid" else 0.7,
+        "conflict": False,
+        "escalations": 0,
+        "unsupported_claims": 0,
+        "warnings": validation_errors or []
+    }
 
     response = SchemaExtractResponse(
         url=req.url,
@@ -171,7 +192,13 @@ Instructions:
         validation_errors=validation_errors if validation_errors else None,
         execution_time_ms=execution_time,
         tokens_used=tokens_used,
-        cached=False
+        cached=False,
+        request_id=req_id,
+        provider_used=providers_used,
+        cache="miss",
+        latency_ms=latency_dict,
+        cost_usd=cost_val,
+        meta=meta_dict
     )
 
     # 7. Write to two-tier cache

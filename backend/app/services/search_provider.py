@@ -28,6 +28,8 @@ async def web_search(
                 freshness=freshness,
             )
             if raw_results:
+                for r in raw_results:
+                    r["provider"] = "brave"
                 logger.debug("Search served by Brave (%d results)", len(raw_results))
                 return raw_results
         except Exception as e:
@@ -37,6 +39,8 @@ async def web_search(
         try:
             raw_results = await serpapi_search(query=query, num_results=num_results)
             if raw_results:
+                for r in raw_results:
+                    r["provider"] = "serpapi"
                 logger.debug("Search served by SerpAPI (%d results)", len(raw_results))
                 return raw_results
         except Exception as e:
@@ -49,6 +53,8 @@ async def web_search(
             time_range=freshness,
         )
         if raw_results:
+            for r in raw_results:
+                r["provider"] = "duckduckgo"
             logger.debug("Search served by DuckDuckGo (%d results)", len(raw_results))
         else:
             logger.warning("All search providers returned no results for query: %s", query)
