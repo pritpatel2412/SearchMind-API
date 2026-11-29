@@ -7,6 +7,23 @@ export default {
   theme: {
     extend: {
       colors: {
+        border: 'var(--border, rgba(255, 255, 255, 0.08))',
+        background: 'var(--background, #0C0C0B)',
+        foreground: 'var(--foreground, #F5F5F4)',
+        card: {
+          DEFAULT: 'var(--card, #161614)',
+          foreground: 'var(--card-foreground, #F5F5F4)'
+        },
+        'primary-foreground': '#FFFFFF',
+        'muted-foreground': 'var(--muted-foreground, #A8A29E)',
+        ring: 'var(--ring, #F15A24)',
+        chart: {
+          1: 'var(--chart-1, #F15A24)',
+          2: 'var(--chart-2, #3B9EFF)',
+          3: 'var(--chart-3, #10B981)',
+          4: 'var(--chart-4, #FBC400)',
+          5: 'var(--chart-5, #A855F7)'
+        },
         primary: '#F15A24',
         'primary-deep': '#D14512',
         'sunshine-300': '#F9C075',

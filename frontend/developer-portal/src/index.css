@@ -5,6 +5,21 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: #0C0C0B;
+    --foreground: #F5F5F4;
+    --card: #161614;
+    --card-foreground: #F5F5F4;
+    --border: rgba(255, 255, 255, 0.08);
+    --muted-foreground: #A8A29E;
+    --ring: #F15A24;
+    --chart-1: #F15A24;
+    --chart-2: #3B9EFF;
+    --chart-3: #10B981;
+    --chart-4: #FBC400;
+    --chart-5: #A855F7;
+  }
+
   body {
     @apply bg-canvas text-ink font-sans selection:bg-primary/20 overflow-x-hidden min-h-screen;
     background-color: #0C0C0B;

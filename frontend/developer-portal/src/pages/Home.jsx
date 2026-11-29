@@ -4,6 +4,7 @@ import { Terminal, Key, ShieldCheck, Cpu, Code, CheckCircle, Sparkles, Database,
 import OrbitImages from '../components/OrbitImages.jsx'
 import PixelBlast from '../components/PixelBlast.jsx'
 import SEO from '../components/SEO.jsx'
+import TestimonialGlobeDemo from '../components/ui/demo'
 
 const techStack = [
   { name: 'LangChain', url: 'https://cdn.simpleicons.org/langchain/white' },
@@ -739,7 +740,12 @@ graph.add_node("search_agent", tool_node)
         </div>
       </section>
 
-      {/* 8. FREQUENTLY ASKED QUESTIONS (AEO Answer Engine Optimization) */}
+      {/* 8. GLOBAL DEVELOPER TESTIMONIALS */}
+      <section id="testimonials" className="w-full py-20 bg-canvas border-t border-hairline relative overflow-hidden">
+        <TestimonialGlobeDemo autoplay={true} />
+      </section>
+
+      {/* 9. FREQUENTLY ASKED QUESTIONS (AEO Answer Engine Optimization) */}
       <section id="faqs" className="w-full py-24 bg-surface/30 border-t border-hairline">
         <div className="max-w-4xl mx-auto px-6 space-y-12">
           <div className="text-center space-y-4">
