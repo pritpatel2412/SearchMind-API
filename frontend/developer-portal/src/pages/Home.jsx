@@ -574,90 +574,164 @@ graph.add_node("search_agent", tool_node)
             <table className="w-full text-left border-collapse text-sm">
               <thead>
                 <tr className="border-b border-hairline bg-surface-code text-xs uppercase tracking-wider text-slate font-mono">
-                  <th className="py-4 px-6 font-semibold">Capability / Metric</th>
-                  <th className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10">SearchMind API</th>
-                  <th className="py-4 px-6 font-semibold">Tavily</th>
-                  <th className="py-4 px-6 font-semibold">Exa</th>
-                  <th className="py-4 px-6 font-semibold">Firecrawl</th>
+                  <th className="py-4 px-6 font-semibold min-w-[220px]">Capability / Metric</th>
+                  <th className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10 min-w-[190px]">SearchMind API</th>
+                  <th className="py-4 px-6 font-semibold min-w-[130px]">Tavily</th>
+                  <th className="py-4 px-6 font-semibold min-w-[130px]">TinyFish</th>
+                  <th className="py-4 px-6 font-semibold min-w-[130px]">Exa</th>
+                  <th className="py-4 px-6 font-semibold min-w-[150px]">Firecrawl</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-hairline font-mono text-xs sm:text-sm">
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Multi-Engine Search Fallback (Brave + SerpAPI + DDG)</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> 3-Tier Fallback
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> 3-Tier Fallback</div>
                   </td>
                   <td className="py-4 px-6 text-slate font-sans">Single Provider</td>
-                  <td className="py-4 px-6 text-slate font-sans">Proprietary Neural</td>
+                  <td className="py-4 px-6 text-slate font-sans">Single Engine</td>
+                  <td className="py-4 px-6 text-slate font-sans">Neural Only</td>
                   <td className="py-4 px-6 text-slate font-sans">Scrape Only (No Search)</td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
-                  <td className="py-4 px-6 text-ink font-sans font-medium">p95 Search Latency</td>
-                  <td className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10">&lt; 250ms</td>
-                  <td className="py-4 px-6 text-slate font-sans">~850ms - 1.4s</td>
-                  <td className="py-4 px-6 text-slate font-sans">~650ms - 1.2s</td>
-                  <td className="py-4 px-6 text-slate font-sans">~2.5s - 5.0s</td>
+                  <td className="py-4 px-6 text-ink font-sans font-medium">Temporal Freshness (FreshQA Accuracy)</td>
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> 70.0% (0.80 P@5)</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">100.0% (0.98 P@5)</td>
+                  <td className="py-4 px-6 text-slate font-sans">90.0% (0.98 P@5)</td>
+                  <td className="py-4 px-6 text-slate font-sans">80.0% (0.56 P@5)</td>
+                  <td className="py-4 px-6 text-slate font-sans">100.0% (0.60 P@5)</td>
+                </tr>
+                <tr className="hover:bg-surface/60 transition-colors">
+                  <td className="py-4 px-6 text-ink font-sans font-medium">Live Web Extraction Latency</td>
+                  <td className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> 1,587 ms</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">~2,800 ms</td>
+                  <td className="py-4 px-6 text-slate font-sans">2,449 ms</td>
+                  <td className="py-4 px-6 text-slate font-sans">~2,600 ms</td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> 1,360 ms</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Clean Markdown &amp; Token Optimization</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> 85% Token Reduction
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> 53%–62% Reduction</div>
                   </td>
                   <td className="py-4 px-6 text-slate font-sans">Basic Snippets</td>
+                  <td className="py-4 px-6 text-slate font-sans">Clean Text</td>
                   <td className="py-4 px-6 text-slate font-sans">Text Chunks</td>
-                  <td className="py-4 px-6 text-accent-green font-sans flex items-center gap-1.5"><Check size={14} /> Full Markdown</td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> Full Markdown</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Schema-Driven Pydantic/JSON Extraction</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> Native /v1/extract/schema
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Native /v1/extract/schema</div>
                   </td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-accent-green font-sans flex items-center gap-1.5"><Check size={14} /> LLM Schema</td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LLM Schema</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Topological Domain Site Mapping</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> Sub-sec /v1/map
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Native /v1/map</div>
                   </td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-accent-green font-sans flex items-center gap-1.5"><Check size={14} /> /map endpoint</td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> /map endpoint</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Persistent Multi-Turn Browser Sessions</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> Native /v1/sessions
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Native /v1/sessions</div>
                   </td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> Stateless</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> Stateless</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> Stateless</td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Stateless</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-amber-400 flex-shrink-0" /> Agent-only</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Stateless</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Stateless</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
-                  <td className="py-4 px-6 text-ink font-sans font-medium">Natural Language Agent Actions</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> Native /v1/actions
+                  <td className="py-4 px-6 text-ink font-sans font-medium">Self-Healing DOM Actions</td>
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Native /v1/action/instruct</div>
                   </td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><X size={14} className="text-red-400" /> No</td>
-                  <td className="py-4 px-6 text-accent-green font-sans flex items-center gap-1.5"><Check size={14} /> Partial Scrape</td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> Yes</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No</div>
+                  </td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> Partial</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors">
                   <td className="py-4 px-6 text-ink font-sans font-medium">Native LangChain &amp; LangGraph Tool Nodes</td>
-                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10 flex items-center gap-1.5">
-                    <Check size={15} className="text-accent-green" /> Python SDK Included
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Python SDK Included</div>
                   </td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><Check size={14} /> LangChain</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><Check size={14} /> LangChain</td>
-                  <td className="py-4 px-6 text-slate font-sans flex items-center gap-1.5"><Check size={14} /> LangChain</td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LangChain</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LangChain</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LangChain</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LangChain</div>
+                  </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors bg-surface-code">
                   <td className="py-4 px-6 text-ink font-sans font-bold">Price per 1,000 Search Queries</td>
                   <td className="py-4 px-6 text-primary font-bold bg-primary/10 border-x border-primary/20 text-base">$1.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$5.00+</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$5.00+</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$6.00+</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$5.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$4.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$5.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">N/A</td>
+                </tr>
+                <tr className="hover:bg-surface/60 transition-colors bg-surface-code">
+                  <td className="py-4 px-6 text-ink font-sans font-bold">Price per 1,000 Web Scrapes</td>
+                  <td className="py-4 px-6 text-primary font-bold bg-primary/10 border-x border-primary/20 text-base">$0.50</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$4.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$3.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$3.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$6.00</td>
                 </tr>
               </tbody>
             </table>
