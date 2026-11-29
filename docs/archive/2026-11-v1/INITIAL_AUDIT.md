@@ -1,3 +1,9 @@
+> [!WARNING]
+> **SUPERSEDED — see [docs/AUDIT.md](../../AUDIT.md)**
+> This document contains historical/uncalibrated reports from the v1 benchmarking run and is retained for audit trails only.
+
+---
+
 # SearchMind API — Initial Architectural & Competitive Audit
 **Date:** November 2026  
 **Auditor:** Principal AI Infrastructure & Benchmark Architect  

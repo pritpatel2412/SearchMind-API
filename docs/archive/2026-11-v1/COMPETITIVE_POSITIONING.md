@@ -1,3 +1,9 @@
+> [!WARNING]
+> **SUPERSEDED — see [docs/AUDIT.md](../../AUDIT.md)**
+> This document contains historical/uncalibrated reports from the v1 benchmarking run and is retained for audit trails only.
+
+---
+
 # SearchMind API — Competitive Positioning & Market Evaluation
 
 **Competitors Evaluated:** Tavily, TinyFish, Exa, Firecrawl, Brave Search, SerpAPI  
