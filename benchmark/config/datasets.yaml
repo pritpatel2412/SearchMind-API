@@ -1,0 +1,38 @@
+# Benchmark Datasets Configuration
+datasets:
+  simpleqa:
+    name: "SimpleQA Verified"
+    type: "factual_accuracy"
+    description: "Short, factual question-answering benchmark demanding high precision and exact source verification."
+    sample_size: 50
+    metric: "precision_and_exact_match"
+
+  freshqa:
+    name: "FreshQA"
+    type: "freshness_and_dynamic_facts"
+    description: "Evaluates search ability to retrieve up-to-date facts, current world events, and temporal changes."
+    sample_size: 40
+    metric: "freshness_and_temporal_accuracy"
+
+  frames:
+    name: "FRAMES"
+    type: "multi_hop_reasoning"
+    description: "Fact Retrieval And Multi-hop Evidence Synthesis benchmark requiring cross-source synthesis."
+    sample_size: 30
+    metric: "multi_hop_recall_and_synthesis"
+
+  searchmind_eval_200:
+    name: "SearchMind 200 Custom Evaluation Suite"
+    type: "comprehensive_multi_task"
+    description: "Custom balanced test suite across 10 categories: factual, recent events, technical doc, multi-hop, ambiguous, extraction, research, false premise, multilingual, code."
+    total_queries: 200
+    categories:
+      factual: 40
+      recent_events: 30
+      technical_docs: 30
+      multi_hop: 25
+      ambiguous: 20
+      extraction: 20
+      deep_research: 15
+      false_premise: 10
+      multilingual: 10
