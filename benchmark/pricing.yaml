@@ -1,0 +1,99 @@
+# SearchMind Competitive Pricing Matrix
+# Canonical source of truth for all pricing comparisons.
+# CI freshness check enforces that as_of date must be within 45 days.
+
+metadata:
+  version: "1.0"
+  last_audited: "2026-11-29"
+  max_stale_days: 45
+
+providers:
+  searchmind_self_hosted:
+    provider: "SearchMind (Self-Hosted)"
+    pricing_model: "BYO Keys / Open Source"
+    search_per_1k_usd: 0.00
+    scrape_per_1k_usd: 0.00
+    unit: "1,000 queries"
+    notes: "Zero markup over upstream provider keys"
+    as_of: "2026-11-29"
+    source_url: "https://github.com/pritpatel2412/SearchMind-API"
+
+  searchmind_managed:
+    provider: "SearchMind (Managed)"
+    pricing_model: "Pay-as-you-go"
+    search_per_1k_usd: 1.00
+    scrape_per_1k_usd: 0.50
+    unit: "1,000 queries"
+    notes: "Aggregated 3-tier fallback with hot-store caching"
+    as_of: "2026-11-29"
+    source_url: "https://github.com/pritpatel2412/SearchMind-API"
+
+  tinyfish:
+    provider: "TinyFish"
+    pricing_model: "Free Tier Available"
+    search_per_1k_usd: 0.00
+    scrape_per_1k_usd: 0.00
+    unit: "1,000 queries"
+    notes: "Search + Fetch free since May 2026 (30 searches/min, 150 URLs/min)"
+    as_of: "2026-11-29"
+    source_url: "https://tinyfish.ai/blog/search-and-fetch-are-now-free-for-every-agent-everywhere"
+
+  parallel:
+    provider: "Parallel"
+    pricing_model: "Pay-as-you-go"
+    search_per_1k_usd: 1.00
+    scrape_per_1k_usd: 1.00
+    unit: "1,000 queries"
+    notes: "$1/1k fast/turbo on own web index"
+    as_of: "2026-11-29"
+    source_url: "https://parallel.ai/articles/the-honest-2026-comparison-web-search-apis-for-ai-agents"
+
+  brave:
+    provider: "Brave Search"
+    pricing_model: "Usage-based"
+    search_per_1k_usd: 5.00
+    scrape_per_1k_usd: 5.00
+    unit: "1,000 queries"
+    notes: "$5.00 per 1k calls for Web and LLM Context API"
+    as_of: "2026-11-29"
+    source_url: "https://parallel.ai/articles/best-ai-search-for-agents"
+
+  perplexity:
+    provider: "Perplexity Search"
+    pricing_model: "Usage-based"
+    search_per_1k_usd: 5.00
+    scrape_per_1k_usd: 5.00
+    unit: "1,000 queries"
+    notes: "$5.00 per 1k search queries on Perplexity Search API"
+    as_of: "2026-11-29"
+    source_url: "https://artificialanalysis.ai/articles/search-api"
+
+  exa:
+    provider: "Exa"
+    pricing_model: "Usage-based"
+    search_per_1k_usd: 7.00
+    scrape_per_1k_usd: 3.00
+    unit: "1,000 queries"
+    notes: "Neural index + Exa Agent API"
+    as_of: "2026-11-29"
+    source_url: "https://openbenchmarks.com/web-search/best-search-apis-and-mcps-for-ai-agents"
+
+  tavily:
+    provider: "Tavily"
+    pricing_model: "Credit-based"
+    search_per_1k_usd: 8.00
+    scrape_per_1k_usd: 8.00
+    unit: "1,000 queries"
+    notes: "$0.008 per credit PAYG (~$8.00/1k basic, ~$16.00/1k advanced)"
+    as_of: "2026-11-29"
+    source_url: "https://usecarly.com/blog/tavily/"
+
+  firecrawl:
+    provider: "Firecrawl"
+    pricing_model: "Credit-based"
+    search_per_1k_usd: 5.00
+    scrape_per_1k_usd: 6.00
+    unit: "1,000 queries"
+    notes: "Scrape, crawl, and Alexandria search API"
+    as_of: "2026-11-29"
+    source_url: "https://the-decoder.com/new-benchmark-ranks-search-apis-for-ai-agents-on-quality-cost-and-speed/"
