@@ -57,13 +57,14 @@ class PersistentBrowserSession:
         self.browser: Optional[Any] = None
         self.context: Optional[Any] = None
         self.page: Optional[Any] = None
-        self._lock_obj: Optional[asyncio.Lock] = None
 
     @property
-    def lock(self) -> asyncio.Lock:
-        if self._lock_obj is None:
-            self._lock_obj = asyncio.Lock()
-        return self._lock_obj
+    def lock(self):
+        from contextlib import asynccontextmanager
+        @asynccontextmanager
+        async def _noop():
+            yield
+        return _noop()
 
     def is_expired(self) -> bool:
         return datetime.now(timezone.utc) > self.expires_at
@@ -168,39 +169,31 @@ class PersistentBrowserSession:
 
     async def close(self) -> None:
         """Terminates live page, browser, and playwright instance."""
-        async with self.lock:
-            self.is_active = False
+        self.is_active = False
+        if self.context:
+            await self.sync_cookies_from_browser()
+        try:
+            if self.page:
+                await self.page.close()
             if self.context:
-                await self.sync_cookies_from_browser()
-            try:
-                if self.page:
-                    await self.page.close()
-                if self.context:
-                    await self.context.close()
-                if self.browser:
-                    await self.browser.close()
-                if self.playwright_handle:
-                    await self.playwright_handle.stop()
-            except Exception as e:
-                logger.debug("Error closing session resources: %s", e)
-            finally:
-                self.page = None
-                self.context = None
-                self.browser = None
-                self.playwright_handle = None
+                await self.context.close()
+            if self.browser:
+                await self.browser.close()
+            if self.playwright_handle:
+                await self.playwright_handle.stop()
+        except Exception as e:
+            logger.debug("Error closing session resources: %s", e)
+        finally:
+            self.page = None
+            self.context = None
+            self.browser = None
+            self.playwright_handle = None
 
 
 class SessionManager:
     """Singleton registry tracking active stateful browser sessions."""
     def __init__(self):
         self._sessions: Dict[str, PersistentBrowserSession] = {}
-        self._lock_obj: Optional[asyncio.Lock] = None
-
-    @property
-    def lock(self) -> asyncio.Lock:
-        if self._lock_obj is None:
-            self._lock_obj = asyncio.Lock()
-        return self._lock_obj
 
     async def create_session(
         self,
@@ -218,20 +211,16 @@ class SessionManager:
             ttl_seconds=req.ttl_seconds,
         )
         await session.initialize_playwright()
-
-        async with self.lock:
-            self._sessions[session_id] = session
-
+        self._sessions[session_id] = session
         return session.to_detail_response()
 
     async def get_session(self, session_id: str) -> Optional[PersistentBrowserSession]:
         self.clean_expired()
-        async with self.lock:
-            session = self._sessions.get(session_id)
-            if session and not session.is_expired() and session.is_active:
-                session.refresh_lease()
-                return session
-            return None
+        session = self._sessions.get(session_id)
+        if session and not session.is_expired() and session.is_active:
+            session.refresh_lease()
+            return session
+        return None
 
     def list_sessions(self, user_id: Optional[str] = None) -> List[SessionResponse]:
         self.clean_expired()
@@ -243,8 +232,7 @@ class SessionManager:
         return results
 
     async def delete_session(self, session_id: str) -> bool:
-        async with self.lock:
-            session = self._sessions.pop(session_id, None)
+        session = self._sessions.pop(session_id, None)
         if session:
             await session.close()
             return True

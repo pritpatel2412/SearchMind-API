@@ -112,9 +112,55 @@ async def run_extraction_benchmark(output_dir: str = "benchmark/results"):
         schema_results.append(eval_metrics)
         print(f"Schema: {item['title']} -> Valid: {eval_metrics['is_schema_valid']}, Recall: {eval_metrics['field_recall']}")
 
+    # 3. Live Provider Extraction Comparison
+    import httpx
+    from benchmark.adapters.firecrawl import FirecrawlAdapter
+    from benchmark.adapters.tinyfish import TinyFishAdapter
+
+    live_comparison = {}
+    test_url = "https://example.com"
+    try:
+        t0 = time.perf_counter()
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            resp = await client.get(test_url)
+            sm_ext = extract_content(resp.text, test_url)
+        sm_lat = (time.perf_counter() - t0) * 1000.0
+        live_comparison["searchmind"] = {
+            "status": "success",
+            "latency_ms": round(sm_lat, 1),
+            "content_length": len(sm_ext.get("content", "")),
+            "title": sm_ext.get("title", "")
+        }
+        print(f"Live Extract [SearchMind]: {round(sm_lat, 1)}ms | Chars: {len(sm_ext.get('content', ''))}")
+    except Exception as e:
+        live_comparison["searchmind"] = {"status": "failed", "error": str(e)}
+
+    fc = FirecrawlAdapter()
+    if fc.is_configured():
+        fc_res = await fc.extract([test_url])
+        live_comparison["firecrawl"] = {
+            "status": fc_res.status,
+            "latency_ms": round(fc_res.latency_ms, 1),
+            "content_length": len(fc_res.items[0].content or "") if fc_res.items else 0,
+            "title": fc_res.items[0].title if fc_res.items else ""
+        }
+        print(f"Live Extract [Firecrawl]: {round(fc_res.latency_ms, 1)}ms | Chars: {live_comparison['firecrawl']['content_length']}")
+
+    tf = TinyFishAdapter()
+    if tf.is_configured():
+        tf_res = await tf.extract([test_url])
+        live_comparison["tinyfish"] = {
+            "status": tf_res.status,
+            "latency_ms": round(tf_res.latency_ms, 1),
+            "content_length": len(tf_res.items[0].content or "") if tf_res.items else 0,
+            "title": tf_res.items[0].title if tf_res.items else ""
+        }
+        print(f"Live Extract [TinyFish]: {round(tf_res.latency_ms, 1)}ms | Chars: {live_comparison['tinyfish']['content_length']}")
+
     summary = {
         "extraction_samples": extraction_results,
-        "schema_samples": schema_results
+        "schema_samples": schema_results,
+        "live_provider_comparison": live_comparison
     }
     out_file = os.path.join(output_dir, "extraction_benchmark.json")
     with open(out_file, "w", encoding="utf-8") as f:

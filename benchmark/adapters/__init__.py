@@ -1,6 +1,17 @@
 """
 Adapter Registry and Factory for Benchmarking.
 """
+import os
+try:
+    from dotenv import load_dotenv
+    benchmark_env = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".env"))
+    if os.path.exists(benchmark_env):
+        load_dotenv(benchmark_env)
+    else:
+        load_dotenv()
+except ImportError:
+    pass
+
 from typing import Dict, Type
 from benchmark.adapters.base import BaseAdapter
 from benchmark.adapters.searchmind import SearchMindAdapter

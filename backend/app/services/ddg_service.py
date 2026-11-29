@@ -1,10 +1,15 @@
 import asyncio
+import base64
 import logging
 import re
 import html
-from urllib.parse import unquote
+from urllib.parse import unquote, parse_qs, urlparse
 from typing import Optional
 import httpx
+try:
+    import lxml.html
+except ImportError:
+    lxml = None
 try:
     from duckduckgo_search import DDGS
 except ImportError:
@@ -14,6 +19,59 @@ except ImportError:
         DDGS = None
 
 logger = logging.getLogger("searchmind.ddg")
+
+async def _fallback_live_search(query: str, num_results: int = 10) -> list[dict]:
+    """Resilient live web search fallback when DuckDuckGo endpoints encounter challenge modals."""
+    if not lxml:
+        return []
+    url = "https://www.bing.com/search"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9"
+    }
+    params = {"q": query}
+    try:
+        async with httpx.AsyncClient(timeout=8.0, follow_redirects=True) as client:
+            resp = await client.get(url, params=params, headers=headers)
+            if resp.status_code != 200:
+                return []
+
+            tree = lxml.html.fromstring(resp.text)
+            results = []
+            for li in tree.xpath('//li[contains(@class, "b_algo")]'):
+                a = li.xpath('.//h2/a')
+                p = li.xpath('.//p')
+                if not a or not a[0].get('href'):
+                    continue
+                href = a[0].get('href')
+                if href.startswith("https://www.bing.com/ck/a?"):
+                    try:
+                        parsed_u = parse_qs(urlparse(href).query).get("u", [""])[0]
+                        if parsed_u and len(parsed_u) > 2:
+                            b = parsed_u[2:]
+                            b += "=" * (-len(b) % 4)
+                            href = base64.urlsafe_b64decode(b).decode()
+                    except Exception:
+                        pass
+                title = "".join(a[0].itertext()).strip()
+                snippet = "".join(p[0].itertext()).strip() if p else ""
+                if title and href:
+                    results.append({
+                        "title": title,
+                        "url": href,
+                        "snippet": snippet,
+                        "published_date": None,
+                        "language": "en",
+                        "family_friendly": True,
+                        "source": "live_web"
+                    })
+                    if len(results) >= num_results:
+                        break
+            return results
+    except Exception as e:
+        logger.debug(f"Live web search fallback failed: {e}")
+        return []
 
 async def _fallback_html_search(query: str, num_results: int = 10) -> list[dict]:
     """Fallback parser using DuckDuckGo HTML endpoint when unofficial SDK encounters rate limits."""
@@ -109,5 +167,9 @@ async def ddg_search(
                 })
         except Exception as e:
             logger.debug(f"Failed to fetch DuckDuckGo SDK results: {e}")
+
+    # 3. Tertiary fallback: High-precision direct live search if prior paths returned empty
+    if not results:
+        results = await _fallback_live_search(query, num_results=num_results)
 
     return results
