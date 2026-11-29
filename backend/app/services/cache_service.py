@@ -11,7 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.database import SessionLocal
 from app.models.cached_results import CachedResult
-from app.redis_client import get_redis
+from app.redis_client import get_redis, trip_redis_circuit
 
 logger = logging.getLogger("searchmind.cache")
 
@@ -51,6 +51,7 @@ async def get_cached(
             if data:
                 return json.loads(data)
     except Exception as e:
+        trip_redis_circuit(30.0)
         logger.warning("Redis cache read failed for %s: %s", cache_key, e)
 
     if not _is_pg_circuit_open():
@@ -112,6 +113,7 @@ async def set_cached(
         if redis:
             await asyncio.wait_for(redis.setex(cache_key, ttl, json.dumps(response_data)), timeout=1.0)
     except Exception as e:
+        trip_redis_circuit(30.0)
         logger.warning("Redis cache write failed for %s: %s", cache_key, e)
 
     if not _is_pg_circuit_open():

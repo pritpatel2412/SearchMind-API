@@ -6,7 +6,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config import settings
 from app.models.api_key import APIKey
-from app.redis_client import get_redis
+from app.redis_client import get_redis, trip_redis_circuit
 from app.services.quota_service import check_monthly_quota
 
 logger = logging.getLogger("searchmind.rate_limiter")
@@ -51,10 +51,13 @@ async def _check_per_minute_rate(api_key: APIKey) -> None:
 
     try:
         redis = await get_redis()
+        if redis is None:
+            raise RuntimeError("Redis client unavailable")
         count = await redis.incr(window_key)
         if count == 1:
             await redis.expire(window_key, 60)
     except Exception as e:
+        trip_redis_circuit(30.0)
         logger.warning("Redis rate limit check failed (%s); using in-memory limiter", e)
         count = _check_in_memory_rate(key_id)
 
@@ -88,10 +91,13 @@ async def check_ip_rate_limit(
 
     try:
         redis = await get_redis()
+        if redis is None:
+            raise RuntimeError("Redis client unavailable")
         count = await redis.incr(redis_key)
         if count == 1:
             await redis.expire(redis_key, window_seconds)
     except Exception as e:
+        trip_redis_circuit(30.0)
         logger.debug("Redis IP rate limit fallback to memory (%s)", e)
         if len(_in_memory_ip_cache) > 2000:
             expired = [k for k, (w, _) in _in_memory_ip_cache.items() if w < window_idx]

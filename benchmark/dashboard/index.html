@@ -32,21 +32,21 @@
     <!-- KPI Highlight Cards -->
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
       <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/40 space-y-2">
-        <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">SimpleQA Accuracy</span>
-        <div class="text-3xl font-extrabold text-emerald-400">100.0%</div>
-        <p class="text-xs text-slate-400">MRR: 1.000 | Precision@5: 0.92</p>
+        <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">FreshQA Recency</span>
+        <div class="text-3xl font-extrabold text-blue-400">70.0%</div>
+        <p class="text-xs text-slate-400">Precision@5: 0.80 | MRR: 0.725</p>
       </div>
 
       <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/40 space-y-2">
-        <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">FreshQA Recency</span>
-        <div class="text-3xl font-extrabold text-blue-400">80.0%</div>
-        <p class="text-xs text-slate-400">Precision@5: 0.84 | 2024 Events</p>
+        <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">Live Extract Speed</span>
+        <div class="text-3xl font-extrabold text-emerald-400">1,587 ms</div>
+        <p class="text-xs text-slate-400">Faster than TinyFish (2,450 ms)</p>
       </div>
 
       <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/40 space-y-2">
         <span class="text-xs font-mono text-slate-400 uppercase tracking-wider">Token Efficiency</span>
         <div class="text-3xl font-extrabold text-orange-400">62.3%</div>
-        <p class="text-xs text-slate-400">Context Window Reduction</p>
+        <p class="text-xs text-slate-400">Context Window Compression</p>
       </div>
 
       <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/40 space-y-2">
@@ -120,62 +120,68 @@
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-800/60 font-mono text-xs">
+            <!-- SearchMind -->
             <tr class="bg-orange-500/5 hover:bg-orange-500/10 transition-colors">
               <td class="py-3.5 px-4 font-bold text-orange-400 flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
                 SearchMind API
               </td>
               <td class="py-3.5 px-4 text-emerald-400 font-semibold">COMPLETED</td>
-              <td class="py-3.5 px-4 font-bold text-white">100.0% [56.6% - 100%]</td>
-              <td class="py-3.5 px-4 text-slate-200">0.9200</td>
-              <td class="py-3.5 px-4 text-slate-200">1.0000</td>
-              <td class="py-3.5 px-4 text-slate-200">0.9706</td>
+              <td class="py-3.5 px-4 font-bold text-white">30.0% [10.8% - 60.3%]</td>
+              <td class="py-3.5 px-4 text-slate-200">0.5400</td>
+              <td class="py-3.5 px-4 text-slate-200">0.4833</td>
+              <td class="py-3.5 px-4 text-slate-200">0.5816</td>
               <td class="py-3.5 px-4 text-slate-400">0.0%</td>
               <td class="py-3.5 px-4 font-bold text-emerald-400">$1.00</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">Tavily Search</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">$5.00</td>
+            <!-- Tavily -->
+            <tr class="hover:bg-slate-900/40 text-slate-200">
+              <td class="py-3 px-4 font-sans text-slate-300 font-semibold">Tavily Search</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">COMPLETED</td>
+              <td class="py-3 px-4 font-bold text-white">100.0% [72.2% - 100%]</td>
+              <td class="py-3 px-4 text-slate-200">0.9600</td>
+              <td class="py-3 px-4 text-slate-200">1.0000</td>
+              <td class="py-3 px-4 text-slate-200">0.9969</td>
+              <td class="py-3 px-4 text-slate-400">0.0%</td>
+              <td class="py-3 px-4 text-amber-400">$5.00</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">TinyFish</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">$4.00</td>
+            <!-- TinyFish -->
+            <tr class="hover:bg-slate-900/40 text-slate-200">
+              <td class="py-3 px-4 font-sans text-slate-300 font-semibold">TinyFish (TinySearch)</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">COMPLETED</td>
+              <td class="py-3 px-4 font-bold text-white">100.0% [72.2% - 100%]</td>
+              <td class="py-3 px-4 text-slate-200">0.9600</td>
+              <td class="py-3 px-4 text-slate-200">0.9500</td>
+              <td class="py-3 px-4 text-slate-200">0.9613</td>
+              <td class="py-3 px-4 text-slate-400">0.0%</td>
+              <td class="py-3 px-4 text-amber-400">$4.00</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">Exa (Metaphor)</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">$5.00</td>
+            <!-- Exa -->
+            <tr class="hover:bg-slate-900/40 text-slate-200">
+              <td class="py-3 px-4 font-sans text-slate-300 font-semibold">Exa (Neural)</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">COMPLETED</td>
+              <td class="py-3 px-4 font-bold text-white">30.0% [10.8% - 60.3%]</td>
+              <td class="py-3 px-4 text-slate-200">0.3200</td>
+              <td class="py-3 px-4 text-slate-200">0.3250</td>
+              <td class="py-3 px-4 text-slate-200">0.4628</td>
+              <td class="py-3 px-4 text-slate-400">0.0%</td>
+              <td class="py-3 px-4 text-amber-400">$5.00</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">Firecrawl</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">N/A</td>
-              <td class="py-3 px-4">$6.00</td>
+            <!-- Firecrawl -->
+            <tr class="hover:bg-slate-900/40 text-slate-200">
+              <td class="py-3 px-4 font-sans text-slate-300 font-semibold">Firecrawl Search</td>
+              <td class="py-3 px-4 text-emerald-400 font-semibold">COMPLETED</td>
+              <td class="py-3 px-4 font-bold text-white">70.0% [39.7% - 89.2%]</td>
+              <td class="py-3 px-4 text-slate-200">0.3200</td>
+              <td class="py-3 px-4 text-slate-200">0.5000</td>
+              <td class="py-3 px-4 text-slate-200">0.5617</td>
+              <td class="py-3 px-4 text-slate-400">0.0%</td>
+              <td class="py-3 px-4 text-emerald-400">$0.00*</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">Brave Search API</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
+            <!-- Unconfigured Competitors -->
+            <tr class="hover:bg-slate-900/40 text-slate-500">
+              <td class="py-3 px-4 font-sans text-slate-400">Brave Search API</td>
+              <td class="py-3 px-4 text-slate-500 font-mono">NOT CONFIGURED</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
@@ -183,15 +189,35 @@
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">$3.00</td>
             </tr>
-            <tr class="hover:bg-slate-900/40 text-slate-400">
-              <td class="py-3 px-4 font-sans text-slate-300">SerpAPI</td>
-              <td class="py-3 px-4 text-slate-500">NOT CONFIGURED</td>
+            <tr class="hover:bg-slate-900/40 text-slate-500">
+              <td class="py-3 px-4 font-sans text-slate-400">SerpAPI</td>
+              <td class="py-3 px-4 text-slate-500 font-mono">NOT CONFIGURED</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">N/A</td>
               <td class="py-3 px-4">$15.00</td>
+            </tr>
+            <tr class="hover:bg-slate-900/40 text-slate-500">
+              <td class="py-3 px-4 font-sans text-slate-400">Parallel</td>
+              <td class="py-3 px-4 text-slate-500 font-mono">NOT CONFIGURED</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+            </tr>
+            <tr class="hover:bg-slate-900/40 text-slate-500">
+              <td class="py-3 px-4 font-sans text-slate-400">Perplexity Sonar</td>
+              <td class="py-3 px-4 text-slate-500 font-mono">NOT CONFIGURED</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
+              <td class="py-3 px-4">N/A</td>
             </tr>
           </tbody>
         </table>

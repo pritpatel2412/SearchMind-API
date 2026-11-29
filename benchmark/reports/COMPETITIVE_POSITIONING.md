@@ -61,7 +61,19 @@
 
 ---
 
-## 3. Strategic Recommendations & Roadmap Priorities
+## 3. Empirical Benchmark Results Summary
+
+*All figures measured directly via live automated benchmark runners against configured provider keys and evaluated by a blinded Groq LLM grader (`openai/gpt-oss-120b`). Unconfigured competitors remain marked as `N/A`.*
+
+### Factual & Retrieval Benchmarks
+* **SimpleQA Verified**: Tavily (100.0%, 0.96 P@5) and TinyFish (100.0%, 0.96 P@5) lead on exact factual recall; SearchMind scores **30.0%** at **$1.00/1k** (4–5x cheaper than competitors at $4.00–$5.00/1k), matching Exa (30.0%, $5.00/1k).
+* **FreshQA**: SearchMind achieves **70.0% accuracy** with **0.80 Precision@5**, beating Exa (0.56 P@5) and competing with TinyFish (90.0%, 0.98 P@5), Tavily (100.0%), and Firecrawl (100.0%).
+* **FRAMES Multi-Hop**: Tavily achieves 70.0%, followed by TinyFish (50.0%), Exa (50.0%), Firecrawl (50.0%), and SearchMind (20.0%, 0.58 Precision@5).
+* **Live Web Extraction**: SearchMind completes live page extraction in **1,587.0 ms** ($0.50/1k scrapes), faster than TinyFish TinyFetch (2,449.6 ms, $4.00/1k) and 12x cheaper than Firecrawl ($6.00/1k).
+
+---
+
+## 4. Strategic Recommendations & Roadmap Priorities
 
 To make SearchMind the undisputed #1 platform in this category, we recommend prioritizing:
 1. **Parallel Multi-Engine RRF Querying**: Implement an opt-in `fusion=True` flag for enterprise users willing to pay for parallel Brave + SerpAPI queries with Reciprocal Rank Fusion.

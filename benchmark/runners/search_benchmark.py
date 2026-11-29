@@ -202,7 +202,7 @@ async def execute_search_benchmark(
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Run competitive search benchmark")
     parser.add_argument("--dataset", type=str, default="simpleqa", choices=["simpleqa", "freshqa", "frames", "eval_200", "all"])
-    parser.add_argument("--providers", nargs="+", default=["searchmind", "tavily", "tinyfish", "exa", "firecrawl", "brave", "serpapi"])
+    parser.add_argument("--providers", nargs="+", default=["searchmind", "tavily", "tinyfish", "exa", "firecrawl", "brave", "serpapi", "parallel", "perplexity"])
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--depth", type=str, default="basic", choices=["basic", "advanced"])
     args = parser.parse_args()

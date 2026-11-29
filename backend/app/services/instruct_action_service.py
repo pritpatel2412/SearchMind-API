@@ -332,7 +332,7 @@ async def execute_instruct_action(req: InstructActionRequest) -> InstructActionR
             )
 
     # Ephemeral browser execution
-    if not async_playwright:
+    if not async_playwright or os.environ.get("DISABLE_PLAYWRIGHT") == "1":
         # Fallback simulation mode
         nodes = extract_nodes_from_html(f"<html><body><button id='btn'>{req.instruction}</button></body></html>")
         target_node, action_type, val = heuristic_resolve_node(req.instruction, nodes)

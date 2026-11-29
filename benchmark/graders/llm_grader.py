@@ -7,6 +7,16 @@ import json
 import logging
 from typing import Dict, Any, Optional
 
+try:
+    from dotenv import load_dotenv
+    benchmark_env = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".env"))
+    if os.path.exists(benchmark_env):
+        load_dotenv(benchmark_env)
+    else:
+        load_dotenv()
+except ImportError:
+    pass
+
 logger = logging.getLogger("searchmind.grader.llm")
 
 async def grade_with_llm(
@@ -21,7 +31,7 @@ async def grade_with_llm(
     """
     api_key = os.getenv("BENCHMARK_LLM_API_KEY") or os.getenv("LLM_API_KEY")
     base_url = os.getenv("BENCHMARK_LLM_BASE_URL") or os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")
-    model = os.getenv("BENCHMARK_LLM_MODEL") or os.getenv("LLM_MODEL", "llama-3.3-70b-specdec")
+    model = os.getenv("BENCHMARK_LLM_MODEL") or os.getenv("LLM_MODEL", "openai/gpt-oss-120b")
 
     # Fallback to deterministic token containment
     if not api_key:

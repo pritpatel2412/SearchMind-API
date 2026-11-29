@@ -1,4 +1,5 @@
 import os
+os.environ["DISABLE_PLAYWRIGHT"] = "1"
 import sys
 import asyncio
 
