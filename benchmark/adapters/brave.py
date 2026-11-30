@@ -1,20 +1,26 @@
 """
 Brave Search API Adapter.
-Official Endpoint: https://api.search.brave.com/res/v1/web/search
+Supports variants: brave_web, brave_llm_context.
+Official Endpoints:
+  - Web: https://api.search.brave.com/res/v1/web/search
+  - LLM Context: https://api.search.brave.com/res/v1/llm/context
 """
 import os
 import time
+import hashlib
+import json
 import httpx
 from typing import Optional
 from benchmark.adapters.base import BaseAdapter, BenchmarkResult, BenchmarkItem
 
 class BraveAdapter(BaseAdapter):
-    def __init__(self, api_key: Optional[str] = None):
+    def __init__(self, api_key: Optional[str] = None, variant: str = "web"):
         key = api_key or os.getenv("BRAVE_API_KEY")
-        super().__init__(api_key=key, base_url="https://api.search.brave.com/res/v1/web/search")
+        super().__init__(api_key=key, base_url="https://api.search.brave.com")
+        self.variant = variant.lower().strip()
 
     def get_provider_name(self) -> str:
-        return "brave"
+        return f"brave_{self.variant}" if self.variant in ("web", "llm_context") else "brave"
 
     def is_configured(self) -> bool:
         return bool(self.api_key and self.api_key.strip())
@@ -35,6 +41,10 @@ class BraveAdapter(BaseAdapter):
             "Accept": "application/json",
             "X-Subscription-Token": self.api_key
         }
+        # Pricing from pricing.yaml: $5.00/1k ($0.005 per query)
+        query_cost = 0.005
+
+        endpoint = f"{self.base_url}/res/v1/llm/context" if self.variant == "llm_context" else f"{self.base_url}/res/v1/web/search"
         params = {
             "q": query,
             "count": min(num_results, 20),
@@ -42,12 +52,15 @@ class BraveAdapter(BaseAdapter):
         }
 
         try:
-            async with httpx.AsyncClient(timeout=10.0) as client:
-                resp = await client.get(self.base_url, headers=headers, params=params)
+            async with httpx.AsyncClient(timeout=15.0) as client:
+                resp = await client.get(endpoint, headers=headers, params=params)
                 latency_ms = (time.perf_counter() - start_time) * 1000.0
 
                 if resp.status_code == 200:
                     data = resp.json()
+                    resp_str = json.dumps(data, sort_keys=True)
+                    resp_hash = hashlib.sha256(resp_str.encode("utf-8")).hexdigest()[:16]
+
                     items = [
                         BenchmarkItem(
                             title=r.get("title", ""),
@@ -64,7 +77,10 @@ class BraveAdapter(BaseAdapter):
                         status="success",
                         latency_ms=latency_ms,
                         items=items,
-                        estimated_cost_usd=(num_results / 1000.0) * 3.00,
+                        cost_usd=query_cost,
+                        estimated_cost_usd=query_cost,
+                        provider_used=["brave"],
+                        response_hash=resp_hash,
                         raw_response=data
                     )
                 else:
@@ -73,7 +89,9 @@ class BraveAdapter(BaseAdapter):
                         query=query,
                         status="failed",
                         latency_ms=latency_ms,
-                        error_message=f"HTTP {resp.status_code}: {resp.text}"
+                        cost_usd=0.0,
+                        provider_used=["brave"],
+                        error_message=f"HTTP {resp.status_code}: {resp.text[:300]}"
                     )
         except Exception as e:
             latency_ms = (time.perf_counter() - start_time) * 1000.0
@@ -82,5 +100,7 @@ class BraveAdapter(BaseAdapter):
                 query=query,
                 status="failed",
                 latency_ms=latency_ms,
+                cost_usd=0.0,
+                provider_used=["brave"],
                 error_message=str(e)
             )

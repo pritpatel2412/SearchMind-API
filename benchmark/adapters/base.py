@@ -19,15 +19,27 @@ class BenchmarkItem(BaseModel):
 class BenchmarkResult(BaseModel):
     provider: str
     query: str
-    status: str  # "success" | "failed" | "not_configured"
+    status: str  # "success" | "failed" | "NOT RUN" | "unsupported"
     latency_ms: float = 0.0
     items: List[BenchmarkItem] = Field(default_factory=list)
     answer: Optional[str] = None
     tokens_used: int = 0
     estimated_cost_usd: float = 0.0
+    cost_usd: float = 0.0
     raw_response: Optional[Any] = None
     error_message: Optional[str] = None
     timestamp: float = Field(default_factory=time.time)
+    request_id: Optional[str] = None
+    provider_used: List[str] = Field(default_factory=list)
+    cache: str = "miss"
+    response_hash: Optional[str] = None
+    reader_answer: Optional[str] = None
+    grader_verdict: Optional[str] = None
+    grader_rationale: Optional[str] = None
+    is_correct: bool = False
+    p_at_5: float = 0.0
+    mrr: float = 0.0
+    ndcg_10: float = 0.0
 
 class BaseAdapter(ABC):
     """Abstract base class for all benchmark providers."""
@@ -75,7 +87,10 @@ class BaseAdapter(ABC):
         return BenchmarkResult(
             provider=self.get_provider_name(),
             query=query,
-            status="not_configured",
+            status="NOT RUN",
             latency_ms=0.0,
-            error_message=f"{self.get_provider_name()} API key is not configured in environment."
+            cost_usd=0.0,
+            error_message=f"{self.get_provider_name()} API key is not configured in environment.",
+            grader_verdict="NOT RUN",
+            grader_rationale="API key missing from environment"
         )

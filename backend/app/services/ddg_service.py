@@ -142,13 +142,13 @@ async def ddg_search(
     if not results and DDGS:
         def blocking_search():
             try:
-                with DDGS() as ddgs:
+                with DDGS(timeout=6) as ddgs:
                     ddg_results = ddgs.text(
                         keywords=query,
                         max_results=num_results,
                         timelimit=timelimit
                     )
-                    return list(ddg_results)
+                    return list(ddg_results) if ddg_results else []
             except Exception as e:
                 logger.debug(f"SDK search exception: {e}")
                 return []

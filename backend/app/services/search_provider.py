@@ -1,3 +1,4 @@
+import asyncio
 import logging
 from typing import Optional
 
@@ -47,10 +48,13 @@ async def web_search(
             logger.error("SerpAPI search failed: %s", e)
 
     try:
-        raw_results = await ddg_search(
-            query=query,
-            num_results=num_results,
-            time_range=freshness,
+        raw_results = await asyncio.wait_for(
+            ddg_search(
+                query=query,
+                num_results=num_results,
+                time_range=freshness,
+            ),
+            timeout=8.0
         )
         if raw_results:
             for r in raw_results:
