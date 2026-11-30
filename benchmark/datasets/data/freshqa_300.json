@@ -1,0 +1,3527 @@
+[
+  {
+    "id": "fqa_0239",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0148",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0189",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0230",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0169",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0187",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0208",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0113",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0157",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0281",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0183",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0108",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0234",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0206",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0207",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0150",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0135",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0184",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0095",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0091",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0288",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0106",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0101",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0136",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0263",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0037",
+    "dataset": "freshqa",
+    "query": "Latest verified: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0159",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0085",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0218",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0152",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0048",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0245",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0158",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0225",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0046",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0096",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0073",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0192",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0227",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0202",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0132",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0231",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0032",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0122",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0213",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0233",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0215",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0103",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0214",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0102",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0040",
+    "dataset": "freshqa",
+    "query": "Latest verified: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0264",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0160",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0166",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0279",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0074",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0138",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0006",
+    "dataset": "freshqa",
+    "query": "What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0089",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0083",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0287",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0144",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0064",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0002",
+    "dataset": "freshqa",
+    "query": "Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0047",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0155",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0118",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0069",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0001",
+    "dataset": "freshqa",
+    "query": "Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0283",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0291",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0216",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0165",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0056",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0137",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0174",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0054",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0127",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0252",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0098",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0185",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0273",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0052",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0120",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0111",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0258",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0243",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0186",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0266",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0004",
+    "dataset": "freshqa",
+    "query": "Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0226",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0211",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0116",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0284",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0059",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0236",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0217",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0041",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0008",
+    "dataset": "freshqa",
+    "query": "Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0200",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0259",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0023",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0177",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0092",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0114",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0027",
+    "dataset": "freshqa",
+    "query": "Latest verified: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0220",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0044",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0269",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0026",
+    "dataset": "freshqa",
+    "query": "Latest verified: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0170",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0018",
+    "dataset": "freshqa",
+    "query": "What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0280",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0145",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0201",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0031",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0238",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0191",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0121",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0082",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0013",
+    "dataset": "freshqa",
+    "query": "Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0256",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0142",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0249",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0237",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0296",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0254",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0267",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0173",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0058",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0274",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0147",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0143",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0289",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0255",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0278",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0014",
+    "dataset": "freshqa",
+    "query": "Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0128",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0134",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0248",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0024",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0104",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0125",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0297",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0042",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0286",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0244",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0294",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0068",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0022",
+    "dataset": "freshqa",
+    "query": "Latest verified: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "dev"
+  },
+  {
+    "id": "fqa_0070",
+    "dataset": "freshqa",
+    "query": "Recent news record: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0010",
+    "dataset": "freshqa",
+    "query": "What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0149",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0167",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0019",
+    "dataset": "freshqa",
+    "query": "What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0036",
+    "dataset": "freshqa",
+    "query": "Latest verified: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0299",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0260",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0130",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0250",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0063",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0188",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0194",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0199",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0246",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0057",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0164",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0153",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0029",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0015",
+    "dataset": "freshqa",
+    "query": "Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0049",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0077",
+    "dataset": "freshqa",
+    "query": "Recent news record: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0051",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0081",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0196",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0139",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0016",
+    "dataset": "freshqa",
+    "query": "What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0088",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0141",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0251",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0298",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0295",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0072",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0020",
+    "dataset": "freshqa",
+    "query": "What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0076",
+    "dataset": "freshqa",
+    "query": "Recent news record: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0066",
+    "dataset": "freshqa",
+    "query": "Recent news record: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0276",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0017",
+    "dataset": "freshqa",
+    "query": "What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0235",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0062",
+    "dataset": "freshqa",
+    "query": "Recent news record: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0115",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0222",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0262",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0090",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0257",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0050",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0140",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0204",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0265",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0203",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0133",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0178",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0268",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0067",
+    "dataset": "freshqa",
+    "query": "Recent news record: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0107",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0012",
+    "dataset": "freshqa",
+    "query": "Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0253",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0007",
+    "dataset": "freshqa",
+    "query": "What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0119",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0292",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0061",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0212",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0271",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0168",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0146",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0126",
+    "dataset": "freshqa",
+    "query": "Temporal query: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0075",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0277",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0005",
+    "dataset": "freshqa",
+    "query": "Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0086",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What flagship open weights model did Meta release in July 2024?",
+    "gold_answer": "Llama 3.1 405B",
+    "acceptable_alternatives": [
+      "Llama 3.1",
+      "405B"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0175",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0300",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0025",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0176",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0193",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0099",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0181",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0043",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0290",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0182",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0190",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0240",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0197",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0242",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0229",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0028",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0100",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0131",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0156",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Tavily in February 2026?",
+    "gold_answer": "Nebius",
+    "acceptable_alternatives": [
+      "Nebius Group"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0110",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0033",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0129",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0210",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0079",
+    "dataset": "freshqa",
+    "query": "Recent news record: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0195",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0021",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0078",
+    "dataset": "freshqa",
+    "query": "Recent news record: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0209",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0065",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0275",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0151",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0223",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0093",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0071",
+    "dataset": "freshqa",
+    "query": "Recent news record: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0011",
+    "dataset": "freshqa",
+    "query": "Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0038",
+    "dataset": "freshqa",
+    "query": "Latest verified: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0221",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0123",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0179",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0034",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0080",
+    "dataset": "freshqa",
+    "query": "Recent news record: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0241",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0009",
+    "dataset": "freshqa",
+    "query": "Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0219",
+    "dataset": "freshqa",
+    "query": "Temporal query: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0224",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0282",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0247",
+    "dataset": "freshqa",
+    "query": "Temporal query: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0055",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0105",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0162",
+    "dataset": "freshqa",
+    "query": "Temporal query: Where were the 2024 Summer Olympic Games hosted?",
+    "gold_answer": "Paris, France",
+    "acceptable_alternatives": [
+      "Paris"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0228",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Chemistry for protein structure prediction with AlphaFold?",
+    "gold_answer": "David Baker, Demis Hassabis, and John Jumper",
+    "acceptable_alternatives": [
+      "Demis Hassabis",
+      "John Jumper",
+      "David Baker"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0124",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0171",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who became the Prime Minister of the United Kingdom in July 2024?",
+    "gold_answer": "Keir Starmer",
+    "acceptable_alternatives": [
+      "Sir Keir Starmer"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0270",
+    "dataset": "freshqa",
+    "query": "Temporal query: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0087",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What AI chip architecture did NVIDIA announce in March 2024 succeeding Hopper?",
+    "gold_answer": "Blackwell",
+    "acceptable_alternatives": [
+      "B200",
+      "GB200"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0285",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0163",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0293",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0198",
+    "dataset": "freshqa",
+    "query": "Temporal query: What year did the European Union AI Act officially enter into force?",
+    "gold_answer": "2024",
+    "acceptable_alternatives": [
+      "August 2024"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0039",
+    "dataset": "freshqa",
+    "query": "Latest verified: What is the ticker symbol for NVIDIA on the Nasdaq?",
+    "gold_answer": "NVDA",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0030",
+    "dataset": "freshqa",
+    "query": "Latest verified: What frontier model family did Anthropic announce in June 2024 featuring Sonnet 3.5?",
+    "gold_answer": "Claude 3.5",
+    "acceptable_alternatives": [
+      "Claude 3.5 Sonnet"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0112",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0232",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0154",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0045",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0109",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who was awarded the 2024 Nobel Prize in Physics for foundational discoveries in machine learning?",
+    "gold_answer": "John Hopfield and Geoffrey Hinton",
+    "acceptable_alternatives": [
+      "Geoffrey Hinton",
+      "John Hopfield"
+    ],
+    "category": "2024_tech_ai",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0003",
+    "dataset": "freshqa",
+    "query": "Who won the 2024 UEFA European Championship?",
+    "gold_answer": "Spain",
+    "acceptable_alternatives": [
+      "Spanish national team"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0060",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0180",
+    "dataset": "freshqa",
+    "query": "Temporal query: What space launch system successfully caught its Super Heavy booster with mechazilla arms in October 2024?",
+    "gold_answer": "Starship",
+    "acceptable_alternatives": [
+      "SpaceX Starship"
+    ],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0117",
+    "dataset": "freshqa",
+    "query": "Temporal query: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0172",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0084",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who won the 2024 Men's Singles Wimbledon title?",
+    "gold_answer": "Carlos Alcaraz",
+    "acceptable_alternatives": [
+      "Alcaraz"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0272",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who is the CEO of Anthropic?",
+    "gold_answer": "Dario Amodei",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0035",
+    "dataset": "freshqa",
+    "query": "Latest verified: Who is the CEO of Microsoft as of 2026?",
+    "gold_answer": "Satya Nadella",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0053",
+    "dataset": "freshqa",
+    "query": "Current 2024-2026 update: Who is the CEO of OpenAI?",
+    "gold_answer": "Sam Altman",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0205",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the 2024 NBA Finals championship?",
+    "gold_answer": "Boston Celtics",
+    "acceptable_alternatives": [
+      "Celtics"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0261",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0094",
+    "dataset": "freshqa",
+    "query": "Fresh development check: Who is the CEO of Google DeepMind?",
+    "gold_answer": "Demis Hassabis",
+    "acceptable_alternatives": [
+      "Sir Demis Hassabis"
+    ],
+    "category": "2024_2026_leadership",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0161",
+    "dataset": "freshqa",
+    "query": "Temporal query: Who won the Super Bowl LVIII in February 2024?",
+    "gold_answer": "Kansas City Chiefs",
+    "acceptable_alternatives": [
+      "Chiefs"
+    ],
+    "category": "2024_sports",
+    "temporal_intent": "recent",
+    "split": "test"
+  },
+  {
+    "id": "fqa_0097",
+    "dataset": "freshqa",
+    "query": "Fresh development check: What company acquired Figma before the merger was cancelled in late 2023?",
+    "gold_answer": "Adobe",
+    "acceptable_alternatives": [],
+    "category": "2024_2026_corporate",
+    "temporal_intent": "recent",
+    "split": "test"
+  }
+]
