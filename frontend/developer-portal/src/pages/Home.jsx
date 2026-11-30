@@ -571,16 +571,16 @@ graph.add_node("search_agent", tool_node)
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-xl border border-hairline bg-surface/40 shadow-sm">
-            <table className="w-full text-left border-collapse text-sm">
+          <div className="overflow-x-auto rounded-xl border border-hairline bg-surface/40 shadow-sm scrollbar-thin">
+            <table className="w-full min-w-[960px] text-left border-collapse text-sm table-fixed">
               <thead>
                 <tr className="border-b border-hairline bg-surface-code text-xs uppercase tracking-wider text-slate font-mono">
-                  <th className="py-4 px-6 font-semibold min-w-[220px]">Capability / Metric</th>
-                  <th className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10 min-w-[190px]">SearchMind API</th>
-                  <th className="py-4 px-6 font-semibold min-w-[130px]">Tavily</th>
-                  <th className="py-4 px-6 font-semibold min-w-[130px]">TinyFish</th>
-                  <th className="py-4 px-6 font-semibold min-w-[130px]">Exa</th>
-                  <th className="py-4 px-6 font-semibold min-w-[150px]">Firecrawl</th>
+                  <th className="py-4 px-6 font-semibold w-[260px]">Capability / Metric</th>
+                  <th className="py-4 px-6 text-primary font-bold bg-primary/5 border-x border-primary/10 w-[200px]">SearchMind API</th>
+                  <th className="py-4 px-6 font-semibold w-[125px]">Tavily</th>
+                  <th className="py-4 px-6 font-semibold w-[125px]">TinyFish</th>
+                  <th className="py-4 px-6 font-semibold w-[125px]">Exa</th>
+                  <th className="py-4 px-6 font-semibold w-[125px]">Firecrawl</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-hairline font-mono text-xs sm:text-sm">
@@ -721,17 +721,17 @@ graph.add_node("search_agent", tool_node)
                 <tr className="hover:bg-surface/60 transition-colors bg-surface-code">
                   <td className="py-4 px-6 text-ink font-sans font-bold">Price per 1,000 Search Queries</td>
                   <td className="py-4 px-6 text-primary font-bold bg-primary/10 border-x border-primary/20 text-base">$1.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">~$8.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$0.00 (Free)</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">~$7.00</td>
                   <td className="py-4 px-6 text-slate font-sans font-medium">$5.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$4.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$5.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">N/A</td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors bg-surface-code">
                   <td className="py-4 px-6 text-ink font-sans font-bold">Price per 1,000 Web Scrapes</td>
                   <td className="py-4 px-6 text-primary font-bold bg-primary/10 border-x border-primary/20 text-base">$0.50</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$4.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$3.00</td>
-                  <td className="py-4 px-6 text-slate font-sans font-medium">$3.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">~$8.00</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">$0.00 (Free)</td>
+                  <td className="py-4 px-6 text-slate font-sans font-medium">~$3.00</td>
                   <td className="py-4 px-6 text-slate font-sans font-medium">$6.00</td>
                 </tr>
               </tbody>

@@ -64,7 +64,7 @@ export const TESTIMONIAL_GLOBE_REVIEWS: GlobeTestimonial[] = [
   },
   {
     id: "bengaluru",
-    quote: "Switching from Tavily dropped our monthly search bill by 80% while cutting p95 latency under 250ms. SearchMind is by far the highest-throughput search API.",
+    quote: "Self-hosting SearchMind with BYO upstream provider keys eliminated commercial markup completely while preserving deterministic receipts and full data sovereignty.",
     name: "Ananya Iyer",
     role: "Staff Search Engineer",
     company: "Monsoon Data Systems",
