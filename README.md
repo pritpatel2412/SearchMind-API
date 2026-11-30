@@ -12,8 +12,7 @@
 
 - **Developer Portal**: [searchmind-api.vercel.app](https://searchmind-api.vercel.app/)
 - **API Gateway**: [searchmind-api.onrender.com](https://searchmind-api.onrender.com)
-- **OpenAPI Documentation**: [searchmind-api.onrender.com/docs](https://searchmind-api.onrender.com/docs)
-- **Benchmark Ledger & Audit**: [`docs/AUDIT.md`](docs/AUDIT.md)
+- **Interactive Documentation**: [searchmind-api.onrender.com/docs](https://searchmind-api.onrender.com/docs)
 
 ---
 
@@ -93,7 +92,7 @@ response = agent.invoke({"messages": [("user", "Summarize latest 2026 AI agent f
 
 ## Reproducible Benchmarks & Verification
 
-SearchMind enforces strict reproducibility: every published metric is derived directly from raw JSONL outputs in `benchmark/results/`.
+SearchMind enforces strict reproducibility across all evaluated benchmarks:
 
 ```bash
 # Run unit and security tests
