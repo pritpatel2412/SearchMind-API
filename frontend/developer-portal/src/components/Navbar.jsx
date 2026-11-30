@@ -59,7 +59,9 @@ export default function Navbar({ token, user, onLogout }) {
               <div className="flex items-center gap-4">
                 <div className="hidden sm:flex flex-col items-end text-right">
                   <span className="text-micro text-ink font-semibold">{user?.email}</span>
-                  <span className="text-micro text-primary font-bold capitalize">{user?.plan} plan</span>
+                  <span className="text-micro text-primary font-bold uppercase tracking-wider">
+                    {user?.plan === 'self_hosted' ? 'Self-Hosted' : user?.plan} plan
+                  </span>
                 </div>
                 <button
                   onClick={onLogout}

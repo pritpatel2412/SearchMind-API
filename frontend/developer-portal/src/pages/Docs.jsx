@@ -383,6 +383,39 @@ export default function Docs({ apiKey }) {
             </div>
 
           </div>
+
+          {/* Contract v1.1 Response Payload Specification */}
+          <div className="space-y-3 pt-6 border-t border-hairline text-left">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Zap size={14} className="text-primary" />
+                <h3 className="text-micro-uppercase text-slate font-bold">Contract v1.1 Response Specification</h3>
+              </div>
+              <span className="text-[10px] font-mono text-primary font-bold">Emitted by All SearchMind Endpoints</span>
+            </div>
+            <p className="text-xs text-slate font-sans leading-relaxed">
+              Every production response contains cryptographic and operational telemetry fields allowing autonomous agents and engineering teams to audit latency attribution, upstream routing, and exact costs incurred.
+            </p>
+            <div className="bg-surface-code border border-white/10 rounded-lg p-4 font-mono text-[11px] text-accent-green overflow-x-auto">
+              <pre>
+                <code>{`{
+  "request_id": "req_01j7b9m2x4c8...",
+  "query": "FastAPI async best practices",
+  "answer": "FastAPI async endpoints leverage non-blocking coroutines...",
+  "results": [ ... ],
+  "provider_used": ["brave_web"],
+  "cache": "miss",
+  "latency_ms": {
+    "provider": 142,
+    "fetch": 110,
+    "rerank": 35,
+    "total": 287
+  },
+  "cost_usd": 0.0010
+}`}</code>
+              </pre>
+            </div>
+          </div>
         </div>
       </div>
     </div>

@@ -274,8 +274,12 @@ console.log(results);`
               <div className="bg-cream-soft/40 backdrop-blur-md border border-hairline p-5 rounded-xl flex items-center justify-between group hover:border-primary/25 hover:shadow-[0_0_15px_rgba(241,90,36,0.06)] transition-all duration-300">
                 <div className="space-y-1">
                   <span className="text-[10px] font-mono text-slate uppercase tracking-wider">Remaining Quota</span>
-                  <p className="text-stat-display text-ink mt-0.5">{usage.remaining_requests.toLocaleString()}</p>
-                  <span className="text-[10.5px] text-slate font-mono block">of {usage.monthly_limit.toLocaleString()} free credits</span>
+                  <p className="text-stat-display text-ink mt-0.5">
+                    {user?.plan === 'self_hosted' ? 'UNLIMITED' : usage.remaining_requests.toLocaleString()}
+                  </p>
+                  <span className="text-[10.5px] text-slate font-mono block">
+                    {user?.plan === 'self_hosted' ? 'Self-Hosted BYO Keys' : `of ${usage.monthly_limit.toLocaleString()} monthly queries`}
+                  </span>
                 </div>
                 <div className="p-3 rounded-lg bg-cream border border-beige-deep text-primary transition-colors group-hover:bg-primary/5">
                   <Key size={16} />
@@ -294,14 +298,18 @@ console.log(results);`
                 </div>
               </div>
 
-              {/* Active Keys */}
-              <div className="bg-cream-soft/40 backdrop-blur-md border border-hairline p-5 rounded-xl flex items-center justify-between group hover:border-[#10b981]/25 hover:shadow-[0_0_15px_rgba(16,185,129,0.06)] transition-all duration-300">
+              {/* Accrued Cost Meter */}
+              <div className="bg-cream-soft/40 backdrop-blur-md border border-hairline p-5 rounded-xl flex items-center justify-between group hover:border-accent-green/25 hover:shadow-[0_0_15px_rgba(16,185,129,0.06)] transition-all duration-300">
                 <div className="space-y-1">
-                  <span className="text-[10px] font-mono text-slate uppercase tracking-wider">Active Keys</span>
-                  <p className="text-stat-display text-ink mt-0.5">{keys.length}</p>
-                  <span className="text-[10.5px] text-slate font-mono block">Credentials fully active</span>
+                  <span className="text-[10px] font-mono text-slate uppercase tracking-wider">Accrued Usage Cost</span>
+                  <p className="text-stat-display text-ink mt-0.5">
+                    {user?.plan === 'self_hosted' ? '$0.00' : `$${((usage.total_requests || 0) * 0.001).toFixed(2)}`}
+                  </p>
+                  <span className="text-[10.5px] text-accent-green font-mono block">
+                    {user?.plan === 'self_hosted' ? 'BYO Keys (0% Markup)' : '@ $1.00 / 1k queries'}
+                  </span>
                 </div>
-                <div className="p-3 rounded-lg bg-cream border border-beige-deep text-[#10b981] transition-colors group-hover:bg-[#10b981]/5">
+                <div className="p-3 rounded-lg bg-cream border border-beige-deep text-accent-green transition-colors group-hover:bg-accent-green/5">
                   <Zap size={16} />
                 </div>
               </div>

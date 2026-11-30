@@ -68,7 +68,7 @@ export default function Home({ token }) {
     },
     {
       q: "Is there a free tier for developers?",
-      a: "Yes. Every developer gets 500 free monthly requests upon sign-up with full access to web search, structured schema extraction, and Python SDK integrations without requiring a credit card."
+      a: "Yes. Every developer gets 1,000 free monthly queries upon sign-up, or can run SearchMind completely free forever self-hosted via Docker Compose with BYO keys and 0% markup."
     }
   ]
 
@@ -83,14 +83,16 @@ export default function Home({ token }) {
     { type: 'cmd', text: '  -d \'{"query": "LangGraph multi-agent systems 2026", "depth": "advanced"}\'' },
     { type: 'status', text: 'Connecting to SearchMind fallback pipeline...' },
     { type: 'status', text: 'Query routed to Brave Search API (142ms)...' },
-    { type: 'status', text: 'Parsing 5 top urls using Trafilatura...' },
-    { type: 'status', text: 'Running LLM re-ranking & synthesis...' },
+    { type: 'status', text: 'Parsing top URLs with Trafilatura + BM25 passage reranking...' },
+    { type: 'status', text: 'Emitting Contract v1.1 response telemetry...' },
     { type: 'res', text: '{' },
+    { type: 'res', text: '  "request_id": "req_01j7b9m2x4c8...",' },
     { type: 'res', text: '  "query": "LangGraph multi-agent systems 2026",' },
-    { type: 'res', text: '  "answer": "Multi-agent architectures in LangGraph leverage centralized routers and state sharing patterns to orchestrate sub-agents. State is passed via shared graphs, and agents run in parallel threads for asynchronous execution.",' },
-    { type: 'res', text: '  "results_count": 5,' },
-    { type: 'res', text: '  "cached": false,' },
-    { type: 'res', text: '  "latency_ms": 328' },
+    { type: 'res', text: '  "answer": "Multi-agent architectures in LangGraph leverage centralized state-sharing routers to orchestrate sub-agents with asynchronous node graphs.",' },
+    { type: 'res', text: '  "provider_used": ["brave"],' },
+    { type: 'res', text: '  "cache": "miss",' },
+    { type: 'res', text: '  "latency_ms": { "provider": 142, "fetch": 110, "rerank": 35, "total": 287 },' },
+    { type: 'res', text: '  "cost_usd": 0.0010' },
     { type: 'res', text: '}' }
   ]
 
@@ -716,6 +718,42 @@ graph.add_node("search_agent", tool_node)
                   </td>
                   <td className="py-4 px-6 text-slate font-sans">
                     <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> LangChain</div>
+                  </td>
+                </tr>
+                <tr className="hover:bg-surface/60 transition-colors">
+                  <td className="py-4 px-6 text-ink font-sans font-medium">Self-Hosted / BYO Keys Deployment</td>
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Free Forever ($0, MIT)</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Cloud Only</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Cloud Only</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> Cloud Only</div>
+                  </td>
+                  <td className="py-4 px-6 text-accent-green font-sans">
+                    <div className="flex items-center gap-1.5"><Check size={14} className="text-accent-green flex-shrink-0" /> Available (AGPL)</div>
+                  </td>
+                </tr>
+                <tr className="hover:bg-surface/60 transition-colors">
+                  <td className="py-4 px-6 text-ink font-sans font-medium">Contract v1.1 Cost &amp; Latency Telemetry</td>
+                  <td className="py-4 px-6 text-accent-green font-bold bg-primary/5 border-x border-primary/10">
+                    <div className="flex items-center gap-1.5"><Check size={15} className="text-accent-green flex-shrink-0" /> Native Latency + Cost USD</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No Cost Telemetry</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No Cost Telemetry</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No Cost Telemetry</div>
+                  </td>
+                  <td className="py-4 px-6 text-slate font-sans">
+                    <div className="flex items-center gap-1.5"><X size={14} className="text-red-400 flex-shrink-0" /> No Cost Telemetry</div>
                   </td>
                 </tr>
                 <tr className="hover:bg-surface/60 transition-colors bg-surface-code">

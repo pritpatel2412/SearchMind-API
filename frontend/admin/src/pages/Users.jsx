@@ -74,7 +74,12 @@ export default function UsersPage() {
   const openEditModal = (user) => {
     setSelectedUser(user)
     setNewPlan(user.plan)
-    setCustomLimit(user.plan === 'enterprise' ? 10000000 : user.plan === 'pro' ? 100000 : user.plan === 'starter' ? 10000 : 500)
+    setCustomLimit(
+      user.plan === 'self_hosted' ? 999999999 :
+      user.plan === 'enterprise' ? 100000 :
+      user.plan === 'pro' ? 25000 :
+      user.plan === 'starter' ? 10000 : 1000
+    )
     setIsEditModalOpen(true)
   }
 
@@ -235,10 +240,11 @@ export default function UsersPage() {
               className="bg-surface text-xs text-ink pl-3 pr-8 py-2 rounded-md border border-beige-deep font-sans font-medium outline-none focus:border-primary focus:ring-1 focus:ring-primary cursor-pointer hover:bg-cream-soft transition-colors appearance-none h-[38px]"
             >
               <option value="all">All Plans</option>
-              <option value="free">Free</option>
+              <option value="self_hosted">Self-Hosted ($0)</option>
+              <option value="free">Free Sandbox</option>
               <option value="starter">Starter</option>
-              <option value="pro">Pro</option>
-              <option value="enterprise">Enterprise</option>
+              <option value="pro">Developer Pro</option>
+              <option value="enterprise">Scale Enterprise</option>
             </select>
             <div className="absolute inset-y-0 right-0 flex items-center pr-2.5 pointer-events-none text-slate">
               <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg>
@@ -304,8 +310,9 @@ export default function UsersPage() {
 
                     <td className="px-6 py-4">
                       <span className={`px-2 py-0.5 rounded text-[10px] font-bold font-mono uppercase border ${
+                        u.plan === 'self_hosted' ? 'bg-accent-green/10 text-accent-green border-accent-green/30' :
                         u.plan === 'enterprise' ? 'bg-purple-500/10 text-purple-600 border-purple-500/20' :
-                        u.plan === 'pro' ? 'bg-accent-green/10 text-accent-green border-accent-green/20' :
+                        u.plan === 'pro' ? 'bg-primary/10 text-primary border-primary/20' :
                         u.plan === 'starter' ? 'bg-accent-blue/10 text-accent-blue border-accent-blue/20' :
                         'bg-cream text-slate border-beige-deep'
                       }`}>
@@ -321,11 +328,12 @@ export default function UsersPage() {
                         <div className="h-1 bg-cream rounded overflow-hidden border border-beige-deep/40">
                           <div 
                             className={`h-full rounded transition-all duration-500 ${
+                              u.plan === 'self_hosted' ? 'bg-accent-green' :
                               u.plan === 'enterprise' ? 'bg-purple-500' :
-                              u.plan === 'pro' ? 'bg-accent-green' :
-                              u.plan === 'starter' ? 'bg-accent-blue' : 'bg-primary'
+                              u.plan === 'pro' ? 'bg-primary' :
+                              u.plan === 'starter' ? 'bg-accent-blue' : 'bg-slate'
                             }`}
-                            style={{ width: `${Math.min(100, (u.usage / (u.plan === 'enterprise' ? 10000000 : u.plan === 'pro' ? 100000 : u.plan === 'starter' ? 10000 : 500)) * 100)}%` }}
+                            style={{ width: `${Math.min(100, (u.usage / (u.plan === 'self_hosted' ? 999999999 : u.plan === 'enterprise' ? 100000 : u.plan === 'pro' ? 25000 : u.plan === 'starter' ? 10000 : 1000)) * 100)}%` }}
                           ></div>
                         </div>
                       </div>
@@ -434,14 +442,20 @@ export default function UsersPage() {
                   onChange={(e) => {
                     const p = e.target.value
                     setNewPlan(p)
-                    setCustomLimit(p === 'enterprise' ? 10000000 : p === 'pro' ? 100000 : p === 'starter' ? 10000 : 500)
+                    setCustomLimit(
+                      p === 'self_hosted' ? 999999999 :
+                      p === 'enterprise' ? 100000 :
+                      p === 'pro' ? 25000 :
+                      p === 'starter' ? 10000 : 1000
+                    )
                   }}
                   className="w-full bg-surface text-xs text-ink px-3 py-2 rounded-md border border-beige-deep font-mono outline-none focus:border-primary focus:ring-1 focus:ring-primary h-[40px] transition-all"
                 >
-                  <option value="free">FREE (500 lifetime limit)</option>
-                  <option value="starter">STARTER ($29/mo - 10K limit)</option>
-                  <option value="pro">PRO ($99/mo - 100K limit)</option>
-                  <option value="enterprise">ENTERPRISE (Custom limit)</option>
+                  <option value="self_hosted">SELF-HOSTED ($0 - Unlimited)</option>
+                  <option value="free">FREE SANDBOX (1,000 queries/mo)</option>
+                  <option value="starter">STARTER (10,000 queries/mo)</option>
+                  <option value="pro">DEVELOPER PRO ($29/mo - 25K queries)</option>
+                  <option value="enterprise">SCALE ENTERPRISE ($99/mo - 100K queries)</option>
                 </select>
               </div>
 
